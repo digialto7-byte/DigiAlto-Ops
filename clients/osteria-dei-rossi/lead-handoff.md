@@ -156,6 +156,15 @@ live project: Site URL https://app.digialto.com and redirect https://app.digialt
 4. CONSOLE_HOST and APP_ORIGIN both set (Production); /open answers 500 without APP_ORIGIN.
 5. platform_add_notice needs the secret-key call to carry role=service_role.
 
+## Incident 2026-11-28 evening: APP_ORIGIN
+- The founder's APP_ORIGIN value in Vercel had an invisible flaw; readAppOrigin threw in the (owner) layout, so every owner page on
+  app.digialto.com returned 500 (founder and Luca locked out). Same-commit redeploys were skipped by vercel.json (fixed by #226).
+- Unblocked: APP_ORIGIN deleted (unset is valid), redeployed (dpl_BaaSpcMgkdKgtZ6k6KRka1j6GQRg); founder confirmed the app works.
+  Console sign-in and reads verified live (console.entered audit row, console_session row, /api/platform/tenants without error).
+- Open: fix builder `session_018fKcCmTPX4aZrsTGvtMrmh` (Sonnet) adds reason codes to origin ConfigErrors and keeps venue pages up when a
+  console-only variable is bad. After it merges: founder sets APP_ORIGIN again (typed by hand on a PC), then test «Entra nel locale».
+  Also verify APP_PUBLIC_ORIGIN (booking cancel links) with one test booking.
+
 ## Founder updates 2026-11-28
 - Single tables added as bookable with seats: DONE.
 - Booking link in Google Business Profile: later, after the website launch is settled.
