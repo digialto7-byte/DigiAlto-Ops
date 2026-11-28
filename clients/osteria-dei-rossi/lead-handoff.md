@@ -165,6 +165,13 @@ live project: Site URL https://app.digialto.com and redirect https://app.digialt
   console-only variable is bad. After it merges: founder sets APP_ORIGIN again (typed by hand on a PC), then test «Entra nel locale».
   Also verify APP_PUBLIC_ORIGIN (booking cancel links) with one test booking.
 
+## MCP connector (founder 2026-11-28: "defaults OK", Claude Max)
+- SP3 verified live 2026-11-28 (console.entered, console.tenant_opened audit rows; founder entered the osteria from the console).
+- Scope: read-only; owner and admin only; bookings as counts per service, no guest data; suppliers/invoices/payables/costs for owner and
+  admin; own per-tenant switch (off by default), later absorbed by SP5.
+- Planner `session_018fKcCmcArZf1kXWyZSdNPm` (Opus) writes docs/plans/2026-11-29-mcp-connector.md + ADR as a docs PR; the founder
+  approves the plan before any build.
+
 ## Founder updates 2026-11-28
 - Single tables added as bookable with seats: DONE.
 - Booking link in Google Business Profile: later, after the website launch is settled.
