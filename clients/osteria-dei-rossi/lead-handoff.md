@@ -161,7 +161,7 @@ live project: Site URL https://app.digialto.com and redirect https://app.digialt
   app.digialto.com returned 500 (founder and Luca locked out). Same-commit redeploys were skipped by vercel.json (fixed by #226).
 - Unblocked: APP_ORIGIN deleted (unset is valid), redeployed (dpl_BaaSpcMgkdKgtZ6k6KRka1j6GQRg); founder confirmed the app works.
   Console sign-in and reads verified live (console.entered audit row, console_session row, /api/platform/tenants without error).
-- Open: fix builder `session_018fKcCmTPX4aZrsTGvtMrmh` (Sonnet) adds reason codes to origin ConfigErrors and keeps venue pages up when a
+- DONE #227 (merged 598307cc; builder retired): reason codes to origin ConfigErrors and keeps venue pages up when a
   console-only variable is bad. After it merges: founder sets APP_ORIGIN again (typed by hand on a PC), then test «Entra nel locale».
   Also verify APP_PUBLIC_ORIGIN (booking cancel links) with one test booking.
 
@@ -169,8 +169,9 @@ live project: Site URL https://app.digialto.com and redirect https://app.digialt
 - SP3 verified live 2026-11-28 (console.entered, console.tenant_opened audit rows; founder entered the osteria from the console).
 - Scope: read-only; owner and admin only; bookings as counts per service, no guest data; suppliers/invoices/payables/costs for owner and
   admin; own per-tenant switch (off by default), later absorbed by SP5.
-- Planner `session_018fKcCmcArZf1kXWyZSdNPm` (Opus) writes docs/plans/2026-11-29-mcp-connector.md + ADR as a docs PR; the founder
-  approves the plan before any build.
+- Planner `session_018fKcCmcArZf1kXWyZSdNPm` (Opus): PR #228 (plan + ADR-050), head 94aae623. Lead L1–L7 sent (all OK; L2 block admin at
+  aal1). Waiting for founder F1–F7 (defaults offered: pre-registered client, 30-day grant, 20/min person, 300/h + 2,000/day venue, DPA addendum
+  before switch-on, 13-month call log, one venue per connection, beta OK). Then the planner records them, I merge #228, PR 0 spike starts.
 
 ## Founder updates 2026-11-28
 - Single tables added as bookable with seats: DONE.

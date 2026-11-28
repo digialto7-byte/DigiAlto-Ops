@@ -83,6 +83,11 @@ Facts live in [[knowledge/clients/osteria-dei-rossi/profile]]. This file tracks 
   - **Redeploy fix (2026-11-28):** #226 (lead): vercel.json's ignored build step skipped every same-commit redeploy, so the founder's
     corrected APP_ORIGIN / APP_PUBLIC_ORIGIN / CONSOLE_HOST never reached production (owner pages and console showed ConfigError).
     Now a redeploy of the deployed commit builds. code-reviewer PASS; all green on 70577c2c; squash c03bcbc2.
+  - **Origin env safety (2026-11-28):** #227: ConfigError carries reason codes (never the value); a bad APP_ORIGIN or CONSOLE_HOST
+    no longer takes venue pages down (owner layout drops the console link, proxy treats a bad CONSOLE_HOST as no console; both
+    reported). Also fixed pgTAP 297's date-dependent substring check (would have gone red on main from 2026-11-29). All green on
+    f9b68490; squash 598307cc. SP3 verified live 2026-11-28 (console sign-in, reads, entering the osteria).
+  - **MCP plan (2026-11-29):** #228 open (plan + ADR-050); lead L1–L7 decided; waiting for the founder's F1–F7.
   - Pins moved outside the plans' lists were re-pinned on purpose with comments and added to the plans (§3.11, §3.15).
 - Done 2026-11-16 to 2026-11-18 (#168–#207; lead V1's read of every diff, CI green on each head; details in each PR):
   - **SP1 per-tenant config, complete:** plan #168; #173, #177, #182, #187, #192 (VAT rates, close codes, locale, `tenant_settings`, PATCH `/api/settings/venue`, venue-neutral extraction prompt).

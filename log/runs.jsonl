@@ -103,3 +103,4 @@
 {"date":"2026-11-28","client":"osteria-dei-rossi","task":"sp3-pr3","agents":["builder-session","code-reviewer","lead-read"],"result":"pass","path":"https://github.com/digialto7-byte/osteria-dei-rossi-app/pull/224","prs":[224]}
 {"date":"2026-11-28","client":"osteria-dei-rossi","task":"sp3-pr4","agents":["builder-session","code-reviewer","lead-read"],"result":"pass","path":"https://github.com/digialto7-byte/osteria-dei-rossi-app/pull/225","prs":[225]}
 {"date":"2026-11-28","client":"osteria-dei-rossi","task":"redeploy-ignore-fix","agents":["lead","code-reviewer"],"result":"pass","path":"https://github.com/digialto7-byte/osteria-dei-rossi-app/pull/226","prs":[226]}
+{"date":"2026-11-28","client":"osteria-dei-rossi","task":"origin-env-safety","agents":["builder-session","code-reviewer","lead-read"],"result":"pass","path":"https://github.com/digialto7-byte/osteria-dei-rossi-app/pull/227","prs":[227]}
