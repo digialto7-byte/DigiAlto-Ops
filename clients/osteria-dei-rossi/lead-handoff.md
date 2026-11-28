@@ -171,7 +171,9 @@ live project: Site URL https://app.digialto.com and redirect https://app.digialt
   admin; own per-tenant switch (off by default), later absorbed by SP5.
 - Planner `session_018fKcCmcArZf1kXWyZSdNPm` (Opus): PR #228 (plan + ADR-050), head 94aae623. Lead L1–L7 sent (all OK; L2 block admin at
   aal1). Waiting for founder F1–F7 (defaults offered: pre-registered client, 30-day grant, 20/min person, 300/h + 2,000/day venue, DPA addendum
-  before switch-on, 13-month call log, one venue per connection, beta OK). Then the planner records them, I merge #228, PR 0 spike starts.
+  before switch-on, 13-month call log, one venue per connection, beta OK). DONE: founder "approve with defaults" 2026-11-29; #228 merged (63b9554e); planner retired.
+- MCP builder `session_018fKcCkot2TASTzkhzRvE8g` (Opus): PR 0 spike on the live project (founder dashboard steps via the lead; C5 SQL
+  shown to the lead before running and reverted), then PR 1–4 one at a time.
 
 ## Founder updates 2026-11-28
 - Single tables added as bookable with seats: DONE.
