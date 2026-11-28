@@ -80,6 +80,9 @@ Facts live in [[knowledge/clients/osteria-dei-rossi/profile]]. This file tracks 
     src/server/platform; all green on 6d2db88f; squash 6d9f8265. **SP3 complete.** Pins outside §4 accepted: venue-detail (step 19),
     playwright-projects (CONSOLE_HOST/APP_ORIGIN). Small item: console sign-in lets platform_support past the password, refused 403 at the
     switch (fail-closed); tighten in a later migration.
+  - **Redeploy fix (2026-11-28):** #226 (lead): vercel.json's ignored build step skipped every same-commit redeploy, so the founder's
+    corrected APP_ORIGIN / APP_PUBLIC_ORIGIN / CONSOLE_HOST never reached production (owner pages and console showed ConfigError).
+    Now a redeploy of the deployed commit builds. code-reviewer PASS; all green on 70577c2c; squash c03bcbc2.
   - Pins moved outside the plans' lists were re-pinned on purpose with comments and added to the plans (§3.11, §3.15).
 - Done 2026-11-16 to 2026-11-18 (#168–#207; lead V1's read of every diff, CI green on each head; details in each PR):
   - **SP1 per-tenant config, complete:** plan #168; #173, #177, #182, #187, #192 (VAT rates, close codes, locale, `tenant_settings`, PATCH `/api/settings/venue`, venue-neutral extraction prompt).
