@@ -1,6 +1,6 @@
 ---
 slug: osteria-dei-rossi
-updated: 2026-11-28
+updated: 2026-11-29
 ---
 
 # Costì / Osteria Dei Rossi: lead hand-off
@@ -31,18 +31,20 @@ The account hits its 5-hour and weekly usage limits. Every turn re-reads the who
   `send_later` safety net per PR. Read migrations yourself; don't spawn reviewers for the lead's reads.
 - The lead itself is replaced the same way: update this file, start a fresh lead, tell the founder.
 
-## Sessions (2026-11-29, lead V4 → V5)
+## Sessions (2026-11-29 evening, lead V5 → V6)
 | Session | Id | State |
 |---|---|---|
-| Lead | V5 `session_018fKcCn6noYxkMrGVg3PPUM` ("Costì Lead V5") | Talks to the founder; merges; reads every migration |
+| Lead | V6: the newest "Costì Lead" chat. V5 `session_018fKcCn6noYxkMrGVg3PPUM` retired at 483k | Talks to the founder; merges; reads every migration |
 | MCP builder 2 (retired, archived) | `session_018fKcChd4pK7EKFFSrxEcYQ` | DONE: #234 (3a, c8ce6ea7) and #235 (3b, 9a02eb29) merged 2026-11-29. NEXT: founder sets CONNECTOR_OAUTH_CLIENT_ID + APP_ORIGIN in Vercel, runs the live smoke in #235's body, then deletes «Costi spike». Left for PR 4: 401 on grant expiry (step 17); nits: prepare `slotFree` only means staff checks passed (no capacity check); notes field not in crea_prenotazione. Then home cleanup (founder order) |
 | MCP builder 1 (retired 2026-11-29, 396k) | `session_018fKcCkot2TASTzkhzRvE8g` | PR 0 spike = docs PR #229 (C1, C5, C9 PASS; C2–C4, C6–C8 wait for the founder's browser run on a PC, 2026-11-29; then delete client «Costi spike»). PR 1 = #231 (switch + grant; head a83d611e, Vault change pushed; lead OKed codes; waiting for its ready/CI report). Then PR 2–4 incl. booking tools (plan §13) |
 | XML builder (retired, archived) | `session_018fKcCkWzmyh7HrqhL7JXm5` | DONE: #230 merged 2026-11-29 (1a93aaed); retire. Open point: verify the `*_metaDato.xml` ignore pattern against Luca's real AdE zip |
 | Retired 2026-11-28/29 | lead V4 `session_018fKcCjvWNDMLKS7RHGSC4m` (481k); SP3 builder 2 `…CkRC2Vse39NA1GuUTc`, builder 3 `…Ck2u6CFsbmohMjKCxd`; origin-fix builder `…CmTPX4aZrsTGvtMrmh`; MCP planner `…CmcArZf1kXWyZSdNPm` | Work merged |
 | Retired 2026-11-27 | lead V3 `session_018fKcCmuFkjv4yhpCbKERjo` and older builders | Work merged |
 
-First steps for V5: `get_session` (no id) for your id; `send_message` to BOTH builders: "Report to session <new id> from now on";
-`subscribe_pr_activity` on #231 (and #229, the XML PR when it appears); `add_repo` digialto7-byte/osteria-dei-rossi-app (push) needs the
+First steps for V6: `get_session` (no id) for your id. No builders are running (all retired and archived). No open app PRs.
+Next work: (1) founder live smoke of the MCP connector (#235 body, plan §10) after the founder sets `CONNECTOR_OAUTH_CLIENT_ID` and `APP_ORIGIN=https://app.digialto.com` (typed by hand) in Vercel Production and redeploys; (2) then the home/bottom-menu cleanup (Sonnet builder, proposal first); (3) MCP PR 4 (401 on grant expiry, step 17) later.
+V5 rulings on #235's open questions: crea_prenotazione without notes is OK for v1; expiry 401 in PR 4; the in-process SDK smoke (no fake verifier in the built app) is OK.
+ `add_repo` digialto7-byte/osteria-dei-rossi-app (push) needs the
 founder's chat approval ("attach the app repo with push access"), then clone to /home/user/osteria-dei-rossi-app.
 
 ## How to merge an app PR
