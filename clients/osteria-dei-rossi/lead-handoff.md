@@ -169,6 +169,9 @@ live project: Site URL https://app.digialto.com and redirect https://app.digialt
 - SP3 verified live 2026-11-28 (console.entered, console.tenant_opened audit rows; founder entered the osteria from the console).
 - Scope: read-only; owner and admin only; bookings as counts per service, no guest data; suppliers/invoices/payables/costs for owner and
   admin; own per-tenant switch (off by default), later absorbed by SP5.
+- **Founder 2026-11-29: bookings in v1:** `disponibilita` (read) + `crea_prenotazione` (write, two-step preview + confirmation token,
+  same procedure as staff POST /api/reservations, source "claude", audited, write limit). Guard exception for that one commit RPC only.
+  Luca has WhatsApp Business, Gmail, Calendar, Docs, Drive (no official Claude WhatsApp connector known: check before promising).
 - Planner `session_018fKcCmcArZf1kXWyZSdNPm` (Opus): PR #228 (plan + ADR-050), head 94aae623. Lead L1–L7 sent (all OK; L2 block admin at
   aal1). Waiting for founder F1–F7 (defaults offered: pre-registered client, 30-day grant, 20/min person, 300/h + 2,000/day venue, DPA addendum
   before switch-on, 13-month call log, one venue per connection, beta OK). DONE: founder "approve with defaults" 2026-11-29; #228 merged (63b9554e); planner retired.
