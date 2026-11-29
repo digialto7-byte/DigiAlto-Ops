@@ -175,6 +175,11 @@ live project: Site URL https://app.digialto.com and redirect https://app.digialt
 - MCP builder `session_018fKcCkot2TASTzkhzRvE8g` (Opus): PR 0 spike on the live project (founder dashboard steps via the lead; C5 SQL
   shown to the lead before running and reverted), then PR 1–4 one at a time.
 
+## Parallel builders (founder 2026-11-29: "go in parallel but reduce model/effort; keep spare for the Mon–Wed reset")
+- MCP builder `session_018fKcCkot2TASTzkhzRvE8g` (Opus): PR 1–4. XML builder `session_018fKcCkWzmyh7HrqhL7JXm5` (Sonnet, effort medium):
+  plan first (lead OKs), then one PR feat/invoice-xml-import. Both rename migrations to sort after main's newest before reporting.
+- New sessions: prefer Sonnet / lower effort unless security-critical server work.
+
 ## Queue after MCP (founder 2026-11-29)
 1. **E-invoice XML intake:** exact XML import (no AI), then automatic delivery (accountant forwarding, or a provider pulling from the
    cassetto fiscale). Research running: `deliverables/2026-11-29-einvoice-intake-research/`. Ask the accountant one question once the
