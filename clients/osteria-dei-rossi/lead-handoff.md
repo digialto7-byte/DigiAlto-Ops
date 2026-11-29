@@ -194,11 +194,12 @@ live project: Site URL https://app.digialto.com and redirect https://app.digialt
    cassetto fiscale). Research running: `deliverables/2026-11-29-einvoice-intake-research/`. Ask the accountant one question once the
    research is in. Later an MCP write tool (draft invoice from Luca's Claude). Founder 2026-11-29: XML before home cleanup; accept .xml, .xml.p7m and the AdE zip export (manual weekly route:
    Fatture e Corrispettivi > Fatture ricevute > download). Luca is downloading from AdE now and holds the files until the import ships.
-2. **Home screen + bottom menu cleanup (to do, screens-only, Sonnet):** the tenant home is too long and cluttered (card list: Personale
+2. **Home screen + bottom menu cleanup (to do, screens-only, Sonnet; founder 2026-11-29: start only after MCP PR 3a and 3b are merged):** the tenant home is too long and cluttered (card list: Personale
    e dispositivi, Prenotazioni, Chiusura del giorno, Importa da file, Menu e prezzi, Tavoli…; bottom bar Home/Gestione/Cucina/Sala/Altro).
    First a short proposal (what stays on Home, what moves to Gestione/Altro, bottom bar items) for founder approval, then build.
    Can run while the MCP builder waits on the founder, but never two builders at once.
 3. Then SP5 → SP6 → SP7 (console feature controls, status, invite).
+- Luca needs his own AdE (Fatture e Corrispettivi) access before downloading invoices; the zip import waits (founder 2026-11-29).
 - **Note (low priority):** tenant-agnostic UI with per-tenant customisation (logo, colours, fonts) = SP9; keep Osteria look until then.
 - Luca reported invoice reading "not working": DB has no invoice rows and no upload since 2026-11-05; likely the APP_ORIGIN outage.
   Asked the founder for Luca's time + message on a retry.
