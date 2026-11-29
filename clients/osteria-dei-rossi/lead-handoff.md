@@ -34,9 +34,9 @@ The account hits its 5-hour and weekly usage limits. Every turn re-reads the who
 ## Sessions (2026-11-29, lead V4 → V5)
 | Session | Id | State |
 |---|---|---|
-| Lead | V5: the newest "Costì Lead" chat | Talks to the founder; merges; reads every migration |
+| Lead | V5 `session_018fKcCn6noYxkMrGVg3PPUM` ("Costì Lead V5") | Talks to the founder; merges; reads every migration |
 | MCP builder (Opus) | `session_018fKcCkot2TASTzkhzRvE8g` | PR 0 spike = docs PR #229 (C1, C5, C9 PASS; C2–C4, C6–C8 wait for the founder's browser run on a PC, 2026-11-29; then delete client «Costi spike»). PR 1 = #231 (switch + grant; head a83d611e, Vault change pushed; lead OKed codes; waiting for its ready/CI report). Then PR 2–4 incl. booking tools (plan §13) |
-| XML builder (Sonnet, medium) | `session_018fKcCkWzmyh7HrqhL7JXm5` | Zip + multi-file e-invoice import (single .xml/.p7m already on main, ADR-044). Plan OKed: no migration/dependency, ≤30 per request, 60/h limit kept. Reports with PR number when CI is green |
+| XML builder (Sonnet, medium) | `session_018fKcCkWzmyh7HrqhL7JXm5` | DONE: #230 merged 2026-11-29 (1a93aaed); retire. Open point: verify the `*_metaDato.xml` ignore pattern against Luca's real AdE zip |
 | Retired 2026-11-28/29 | lead V4 `session_018fKcCjvWNDMLKS7RHGSC4m` (481k); SP3 builder 2 `…CkRC2Vse39NA1GuUTc`, builder 3 `…Ck2u6CFsbmohMjKCxd`; origin-fix builder `…CmTPX4aZrsTGvtMrmh`; MCP planner `…CmcArZf1kXWyZSdNPm` | Work merged |
 | Retired 2026-11-27 | lead V3 `session_018fKcCmuFkjv4yhpCbKERjo` and older builders | Work merged |
 
