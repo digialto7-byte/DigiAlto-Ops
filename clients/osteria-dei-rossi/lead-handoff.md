@@ -175,6 +175,19 @@ live project: Site URL https://app.digialto.com and redirect https://app.digialt
 - MCP builder `session_018fKcCkot2TASTzkhzRvE8g` (Opus): PR 0 spike on the live project (founder dashboard steps via the lead; C5 SQL
   shown to the lead before running and reverted), then PR 1–4 one at a time.
 
+## Queue after MCP (founder 2026-11-29)
+1. **Home screen + bottom menu cleanup (to do, screens-only, Sonnet):** the tenant home is too long and cluttered (card list: Personale
+   e dispositivi, Prenotazioni, Chiusura del giorno, Importa da file, Menu e prezzi, Tavoli…; bottom bar Home/Gestione/Cucina/Sala/Altro).
+   First a short proposal (what stays on Home, what moves to Gestione/Altro, bottom bar items) for founder approval, then build.
+   Can run while the MCP builder waits on the founder, but never two builders at once.
+2. **E-invoice XML intake:** exact XML import (no AI), then automatic delivery (accountant forwarding, or a provider pulling from the
+   cassetto fiscale). Research running: `deliverables/2026-11-29-einvoice-intake-research/`. Ask the accountant one question once the
+   research is in. Later an MCP write tool (draft invoice from Luca's Claude).
+3. Then SP5 → SP6 → SP7 (console feature controls, status, invite).
+- **Note (low priority):** tenant-agnostic UI with per-tenant customisation (logo, colours, fonts) = SP9; keep Osteria look until then.
+- Luca reported invoice reading "not working": DB has no invoice rows and no upload since 2026-11-05; likely the APP_ORIGIN outage.
+  Asked the founder for Luca's time + message on a retry.
+
 ## Founder updates 2026-11-28
 - Single tables added as bookable with seats: DONE.
 - Booking link in Google Business Profile: later, after the website launch is settled.
