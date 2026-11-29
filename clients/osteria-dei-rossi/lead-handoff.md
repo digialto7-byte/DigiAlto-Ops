@@ -31,16 +31,18 @@ The account hits its 5-hour and weekly usage limits. Every turn re-reads the who
   `send_later` safety net per PR. Read migrations yourself; don't spawn reviewers for the lead's reads.
 - The lead itself is replaced the same way: update this file, start a fresh lead, tell the founder.
 
-## Sessions (2026-11-28)
+## Sessions (2026-11-29, lead V4 → V5)
 | Session | Id | State |
 |---|---|---|
-| Lead | V4: the newest "Costì Lead" chat | Talks to the founder; merges; reads every migration |
-| SP3 builder 3 | `session_018fKcCk2u6CFsbmohMjKCxd` (Opus, started 2026-11-28 02:13) | Builds SP3 PR 3 → 4; reports per PR (head sha + migrations); waits for "merged" |
-| SP3 builder 2 | `session_018fKcCkRC2Vse39NA1GuUTc` | RETIRED 2026-11-28 after #223 (PR 2) merged, context 349k. A fresh builder takes PR 3 → 4; reports per PR (head sha + every migration's full text); waits for "merged" before the next |
-| Retired 2026-11-27 | lead V3 `session_018fKcCmuFkjv4yhpCbKERjo` (context 746k); SP3 builder 1 `session_018fKcChwFTGwvXPBYgvYmni`; SP3 planner `session_018fKcCk2JNJN61SoRZLbdqB`; SP0 runner `session_018fKcCi8swzD2K1GtTu7eGG`; SP2 builders `session_018fKcCn5E3P3X8YGJrsVi2W`, `session_018fKcCkp9AHjyKWBYmdgSAK`, `session_018fKcCj1C7X1BQWLt39SYjK`; comanda PR 4 builder `session_018fKcCk6qy2mws1vqGWgjke` | Work merged; nothing pending in them |
+| Lead | V5: the newest "Costì Lead" chat | Talks to the founder; merges; reads every migration |
+| MCP builder (Opus) | `session_018fKcCkot2TASTzkhzRvE8g` | PR 0 spike = docs PR #229 (C1, C5, C9 PASS; C2–C4, C6–C8 wait for the founder's browser run on a PC, 2026-11-29; then delete client «Costi spike»). PR 1 = #231 (switch + grant; head a83d611e, Vault change pushed; lead OKed codes; waiting for its ready/CI report). Then PR 2–4 incl. booking tools (plan §13) |
+| XML builder (Sonnet, medium) | `session_018fKcCkWzmyh7HrqhL7JXm5` | Zip + multi-file e-invoice import (single .xml/.p7m already on main, ADR-044). Plan OKed: no migration/dependency, ≤30 per request, 60/h limit kept. Reports with PR number when CI is green |
+| Retired 2026-11-28/29 | lead V4 `session_018fKcCjvWNDMLKS7RHGSC4m` (481k); SP3 builder 2 `…CkRC2Vse39NA1GuUTc`, builder 3 `…Ck2u6CFsbmohMjKCxd`; origin-fix builder `…CmTPX4aZrsTGvtMrmh`; MCP planner `…CmcArZf1kXWyZSdNPm` | Work merged |
+| Retired 2026-11-27 | lead V3 `session_018fKcCmuFkjv4yhpCbKERjo` and older builders | Work merged |
 
-The new lead's first steps: `get_session` (no id) for its own id, then `send_message` to SP3 builder 2 with the new lead id
-("report to session <new id> from now on"), then `subscribe_pr_activity` on any open SP3 PR.
+First steps for V5: `get_session` (no id) for your id; `send_message` to BOTH builders: "Report to session <new id> from now on";
+`subscribe_pr_activity` on #231 (and #229, the XML PR when it appears); `add_repo` digialto7-byte/osteria-dei-rossi-app (push) needs the
+founder's chat approval ("attach the app repo with push access"), then clone to /home/user/osteria-dei-rossi-app.
 
 ## How to merge an app PR
 0. The lead's GitHub tools only reach repos attached to its session: call `add_repo` (the founder must approve it in chat: "attach the app repo with push access") (owner `digialto7-byte`, repo
@@ -57,6 +59,8 @@ The new lead's first steps: `get_session` (no id) for its own id, then `send_mes
    `main` into the branch) restarts CI; never push an empty commit or close and reopen.
    Known hazard: "ports still in use … 54322" when the runner's own agent holds that port (seen once, on
    #207). If it recurs, fix it by moving the stack ports (54320–54329) below the 32768 ephemeral range.
+
+## Merged since V3 (V4, 2026-11-28/29): #223 #224 #225 (SP3 complete, verified live), #226 (redeploy ignore fix), #227 (origin env safety + pgTAP 297 date fix), #228 (MCP plan + ADR-050). Live DB newest migration 20261208101200.
 
 ## State on 2026-11-28 (lead V3 → V4)
 Merged and live (lead read of every migration, CI green on each head):
