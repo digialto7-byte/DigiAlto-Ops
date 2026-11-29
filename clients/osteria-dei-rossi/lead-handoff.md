@@ -60,6 +60,8 @@ founder's chat approval ("attach the app repo with push access"), then clone to 
    Known hazard: "ports still in use … 54322" when the runner's own agent holds that port (seen once, on
    #207). If it recurs, fix it by moving the stack ports (54320–54329) below the 32768 ephemeral range.
 
+## Merged by V5 (2026-11-29): #230 (e-invoice zip/bulk import, 1a93aaed), #231 (MCP PR 1 switch + grant, 1a97dd5b; live DB newest migration 20261208101400). MCP builder on PR 2 (refuse connector tokens in withApi first; .env.example CONNECTOR_OAUTH_CLIENT_ID line).
+
 ## Merged since V3 (V4, 2026-11-28/29): #223 #224 #225 (SP3 complete, verified live), #226 (redeploy ignore fix), #227 (origin env safety + pgTAP 297 date fix), #228 (MCP plan + ADR-050). Live DB newest migration 20261208101200.
 
 ## State on 2026-11-28 (lead V3 → V4)
