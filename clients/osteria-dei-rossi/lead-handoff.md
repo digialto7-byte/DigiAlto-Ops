@@ -206,7 +206,7 @@ live project: Site URL https://app.digialto.com and redirect https://app.digialt
 ## Founder updates 2026-11-28
 - Single tables added as bookable with seats: DONE.
 - Booking link in Google Business Profile: later, after the website launch is settled.
-- Luca's authenticator: when he can (until then he has no TOTP).
+- Luca's authenticator: DONE 2026-11-29 (verified TOTP, created 09:48 UTC; owner 07df2e29…).
 - Old network secret for `wkdoksxztjjcecglalii.supabase.co`: leave it (a different project from live `wjowhjsfpcdykxwgjipq`; no impact).
 
 ## Waiting on the founder (details in `founder-steps.md`)
