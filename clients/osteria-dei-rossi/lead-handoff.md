@@ -1,6 +1,6 @@
 ---
 slug: osteria-dei-rossi
-updated: 2026-11-29
+updated: 2026-12-02
 ---
 
 # Costì / Osteria Dei Rossi: lead hand-off
@@ -31,21 +31,38 @@ The account hits its 5-hour and weekly usage limits. Every turn re-reads the who
   `send_later` safety net per PR. Read migrations yourself; don't spawn reviewers for the lead's reads.
 - The lead itself is replaced the same way: update this file, start a fresh lead, tell the founder.
 
-## Sessions (2026-11-29 evening, lead V5 → V6)
+## Sessions (2026-12-02 evening, lead V6 → V7)
 | Session | Id | State |
 |---|---|---|
-| Lead | V6: the newest "Costì Lead" chat. V5 `session_018fKcCn6noYxkMrGVg3PPUM` retired at 483k | Talks to the founder; merges; reads every migration |
-| MCP builder 2 (retired, archived) | `session_018fKcChd4pK7EKFFSrxEcYQ` | DONE: #234 (3a, c8ce6ea7) and #235 (3b, 9a02eb29) merged 2026-11-29. NEXT: founder sets CONNECTOR_OAUTH_CLIENT_ID + APP_ORIGIN in Vercel, runs the live smoke in #235's body, then deletes «Costi spike». Left for PR 4: 401 on grant expiry (step 17); nits: prepare `slotFree` only means staff checks passed (no capacity check); notes field not in crea_prenotazione. Then home cleanup (founder order) |
-| MCP builder 1 (retired 2026-11-29, 396k) | `session_018fKcCkot2TASTzkhzRvE8g` | PR 0 spike = docs PR #229 (C1, C5, C9 PASS; C2–C4, C6–C8 wait for the founder's browser run on a PC, 2026-11-29; then delete client «Costi spike»). PR 1 = #231 (switch + grant; head a83d611e, Vault change pushed; lead OKed codes; waiting for its ready/CI report). Then PR 2–4 incl. booking tools (plan §13) |
-| XML builder (retired, archived) | `session_018fKcCkWzmyh7HrqhL7JXm5` | DONE: #230 merged 2026-11-29 (1a93aaed); retire. Open point: verify the `*_metaDato.xml` ignore pattern against Luca's real AdE zip |
-| Retired 2026-11-28/29 | lead V4 `session_018fKcCjvWNDMLKS7RHGSC4m` (481k); SP3 builder 2 `…CkRC2Vse39NA1GuUTc`, builder 3 `…Ck2u6CFsbmohMjKCxd`; origin-fix builder `…CmTPX4aZrsTGvtMrmh`; MCP planner `…CmcArZf1kXWyZSdNPm` | Work merged |
-| Retired 2026-11-27 | lead V3 `session_018fKcCmuFkjv4yhpCbKERjo` and older builders | Work merged |
+| Lead | V7: the newest "Costì Lead" chat. V6 `session_018fKcCmzL791rGoPQ4z5rrw` retired at 387k | Talks to the founder; merges; reads every migration |
+| Opus builder (push + earlier work) | `session_018fKcCmgMsNz99zzmih4EmC` | Building **web push PR B** (sw.js push/notificationclick, «Notifiche» card + iOS Home-Screen hint, subscribe/unsubscribe/test routes, «Costi fissi» link in Altro › Impostazioni). Merged by it: #238, #239, #240, #241. Retire after PR B; ~130k+ context |
+| Opus builder, effort medium | `session_018fKcCiz9c4s6obsi9ji55o` | **#243 fatture → costi fissi** (draft). Told to rename its migration to `20261209100100_invoice_fixed_cost.sql`, merge main (no rebase), fix pins, then report. Plan in `docs/plans/2026-12-02-invoice-fixed-costs.md` |
+| Sonnet builder | `session_018fKcCkW8vjjWZZZaNzy6BF` | DONE (#237, #242). Idle; archive once the founder has seen the board |
+| Retired | V5 `session_018fKcCn6noYxkMrGVg3PPUM`, earlier builders | Work merged |
 
-First steps for V6: `get_session` (no id) for your id. No builders are running (all retired and archived). No open app PRs.
-Next work: (1) founder live smoke of the MCP connector (#235 body, plan §10) after the founder sets `CONNECTOR_OAUTH_CLIENT_ID` and `APP_ORIGIN=https://app.digialto.com` (typed by hand) in Vercel Production and redeploys; (2) then the home/bottom-menu cleanup (Sonnet builder, proposal first); (3) MCP PR 4 (401 on grant expiry, step 17) later.
-V5 rulings on #235's open questions: crea_prenotazione without notes is OK for v1; expiry 401 in PR 4; the in-process SDK smoke (no fake verifier in the built app) is OK.
- `add_repo` digialto7-byte/osteria-dei-rossi-app (push) needs the
-founder's chat approval ("attach the app repo with push access"), then clone to /home/user/osteria-dei-rossi-app.
+**Open app PRs:** #243 (above); **#244** (lead's own: `.env.example` VAPID vars blank + runbook rows; config tests 167 pass locally; subscribed; merge when CI green, head a33d3c7b).
+**Merge order:** #244 any time; #243 after its rename (must sort after main's newest); web push PR B whenever green.
+**Founder 2026-12-02: weekly usage reset; parallel builders OK with sensible model/effort; MVP: keep NEW tests lean, never weaken existing ones.**
+
+## Merged by V6 (2026-11-29 → 12-02), all CI green, lead read every migration
+- #236 fix: MCP confirmation token cut by the 300-char sanitiser → `toolData(…, verbatim)` for schema-pinned tokens. Lesson: long opaque tokens must bypass the cap only after an inert-alphabet schema.
+- #237 home/menu cleanup + ONE invoice upload picker (`src/lib/invoices/upload-plan.ts`); «Impostazioni» nav group in Altro (Collegamento a Claude, Tavoli e coperto).
+- #238 manual ingredient price = third cost basis `manual` (unit_price on the append-only `ingredient_cost_basis`; owner/admin; audited). Live migrations 20261208102100/102200.
+- #239 + #240 MCP catalogue writes: `crea_ingrediente`, `prezzo_ingrediente`, `crea_ricetta`, `nuova_versione_ricetta` (two-step, preview = real run rolled back, body kept server-side in `app.connector_write_pending`, short token, 30 writes/h/venue, allergens never set) + read `ricette`. Migration 20261208102300.
+- #242 Prenotazioni board «Lista | Schema» for owner/admin/waiter (`public.reservation_board()`, migration 20261208102400).
+- #241 web push PR A (ADR-051, outbox + delivery, cron 'web-push' every minute only when due, node:crypto VAPID/aes128gcm, endpoint allowlist; migration **20261209100000 = live newest**).
+- GitHub merge API gave 502 / "merge already in progress" on #239 for ~10 min; a later retry worked. Don't hammer.
+
+## MCP state (2026-12-02)
+- Live and working for the founder and **Luca** (connected via claude.ai; Claude Code works through the claude.ai connector when signed in with a subscription; a local `--client-id` + localhost redirect is NOT set up).
+- Founder still to report: booking retest after #236, «Revoca»/switch-off, 1-hour refresh, then delete «Costi spike»; AT14 (catalogue writes) on staging.
+- PR 4 later: 401 + WWW-Authenticate on grant expiry, «Rinnova», Playwright, runbook, NUL input → validation code, slotFree capacity, booking notes, clearing a sale price.
+- **DPA addendum: founder 2026-12-02 "later"** (Luca already connected).
+
+## Waiting on the founder (new)
+- Web push keys: `npx web-push generate-vapid-keys` (or `npx tsx scripts/vapid-keys.ts`) on his PC; Vercel Production: `VAPID_PRIVATE_KEY` (Sensitive), `NEXT_PUBLIC_VAPID_PUBLIC_KEY`, `VAPID_SUBJECT=https://app.digialto.com`; redeploy. Then, after PR B: iPhone Home-Screen app › Altro › Impostazioni › Notifiche › Attiva › Invia una prova.
+- Fixed costs: owner+admin now (founder 2026-12-02; was owner-only — that is why the founder, an admin, could not find them).
+- Approve «da approvare» strings from #237–#243.
 
 ## How to merge an app PR
 0. The lead's GitHub tools only reach repos attached to its session: call `add_repo` (the founder must approve it in chat: "attach the app repo with push access") (owner `digialto7-byte`, repo
