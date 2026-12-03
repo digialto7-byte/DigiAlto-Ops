@@ -219,6 +219,7 @@ live project: Site URL https://app.digialto.com and redirect https://app.digialt
    First a short proposal (what stays on Home, what moves to Gestione/Altro, bottom bar items) for founder approval, then build.
    Can run while the MCP builder waits on the founder, but never two builders at once.
 3. Then SP5 → SP6 → SP7 (console feature controls, status, invite).
+- **Small (founder 2026-12-03):** «Centri di costo» screen in Altro › Impostazioni (add, rename, deactivate; owner/admin; API `/api/cost-centres` exists, no screen). Until then the lead adds centres by SQL. 2026-12-03: the lead added Spese generali, Affitto, Utenze, Manutenzione, Consulenze at tenant #1 (created_by = the founder's admin row) after the founder found the «Centro di costo» list empty.
 - Luca needs his own AdE (Fatture e Corrispettivi) access before downloading invoices; the zip import waits (founder 2026-11-29).
 - **Note (low priority):** tenant-agnostic UI with per-tenant customisation (logo, colours, fonts) = SP9; keep Osteria look until then.
 - Luca reported invoice reading "not working": DB has no invoice rows and no upload since 2026-11-05; likely the APP_ORIGIN outage.
