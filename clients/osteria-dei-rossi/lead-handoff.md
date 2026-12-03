@@ -60,6 +60,7 @@ The account hits its 5-hour and weekly usage limits. Every turn re-reads the who
 - **DPA addendum: founder 2026-12-02 "later"** (Luca already connected).
 
 ## Waiting on the founder (new)
+- DONE 2026-12-03: VAPID keys set in Vercel Production by the founder, redeployed (dpl_F8CBMg56…); test push arrived on his iPhone (Home-Screen app). Web push live. Next live check: a real online booking should notify.
 - Web push keys: `npx web-push generate-vapid-keys` (or `npx tsx scripts/vapid-keys.ts`) on his PC; Vercel Production: `VAPID_PRIVATE_KEY` (Sensitive), `NEXT_PUBLIC_VAPID_PUBLIC_KEY`, `VAPID_SUBJECT=https://app.digialto.com`; redeploy. Then, after PR B: iPhone Home-Screen app › Altro › Impostazioni › Notifiche › Attiva › Invia una prova.
 - Fixed costs: owner+admin now (founder 2026-12-02; was owner-only — that is why the founder, an admin, could not find them).
 - Approve «da approvare» strings from #237–#243.
