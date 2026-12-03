@@ -121,3 +121,4 @@
 {"date":"2026-12-02","client":"osteria-dei-rossi","task":"web-push-pr-b","agents":["tdd-guide","code-reviewer"],"result":"pass","path":"https://github.com/digialto7-byte/osteria-dei-rossi-app/pull/245"}
 {"date":"2026-12-02","client":"osteria-dei-rossi","task":"env-example-vapid","agents":["lead"],"result":"pass","path":"https://github.com/digialto7-byte/osteria-dei-rossi-app/pull/244"}
 {"date":"2026-12-02","client":"osteria-dei-rossi","task":"invoice-fixed-costs","agents":["tdd-guide","code-reviewer"],"result":"pass","path":"https://github.com/digialto7-byte/osteria-dei-rossi-app/pull/243"}
+{"date":"2026-12-03","client":"osteria-dei-rossi","task":"menu-drawer-home-notifiche","agents":["sonnet-builder","code-reviewer"],"result":"pass","path":"https://github.com/digialto7-byte/osteria-dei-rossi-app/pull/247"}
