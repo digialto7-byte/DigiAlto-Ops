@@ -59,6 +59,11 @@ The account hits its 5-hour and weekly usage limits. Every turn re-reads the who
 - PR 4 later: 401 + WWW-Authenticate on grant expiry, «Rinnova», Playwright, runbook, NUL input → validation code, slotFree capacity, booking notes, clearing a sale price.
 - **DPA addendum: founder 2026-12-02 "later"** (Luca already connected).
 
+## Founder decisions 2026-12-03
+- **Costi fissi = Centri di costo** (replaces the 6 fixed categories of 2026-12-02): every approved non-stock line counts automatically as a fixed cost of its cost centre in the invoice month (per-centre «Conta nei costi fissi», default on); no manual link; the centres screen lives inside Costi fissi. Typed rent/utilities/labour stay. Builder `session_018fKcCn2Y4ABQsyuxG4LVMo` (one PR with the Home redesign).
+- **Home redesign:** one card style with icons; Notifiche for owner AND admin (bug: admin never saw it); «Da fare» rows; Andamento tiles: empty → title + «Dettagli ▾», links → → button; password link to the ☰ drawer.
+- SP5 builder `session_018fKcCm8mps4qisUQzcGL3U`: plan #248 OK'd with L1–L3 (trigger skips service/cron and nested gates; public booking gated inside SQL; feature_check JWT-only).
+
 ## Waiting on the founder (new)
 - DONE 2026-12-03: VAPID keys set in Vercel Production by the founder, redeployed (dpl_F8CBMg56…); test push arrived on his iPhone (Home-Screen app). Web push live. Next live check: a real online booking should notify.
 - Web push keys: `npx web-push generate-vapid-keys` (or `npx tsx scripts/vapid-keys.ts`) on his PC; Vercel Production: `VAPID_PRIVATE_KEY` (Sensitive), `NEXT_PUBLIC_VAPID_PUBLIC_KEY`, `VAPID_SUBJECT=https://app.digialto.com`; redeploy. Then, after PR B: iPhone Home-Screen app › Altro › Impostazioni › Notifiche › Attiva › Invia una prova.
