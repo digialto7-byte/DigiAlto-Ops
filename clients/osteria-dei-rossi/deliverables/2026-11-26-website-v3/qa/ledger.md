@@ -151,7 +151,7 @@ Not changed: `site/main.js`, the styles, the images, the 404 page (it has no Wha
 | `python3 scripts/check_repo.py` | passes |
 | Lead's look at the booking blocks (home strip, home `#prenota`, Dove siamo first screen and `#prenota`, menu and wine list booking blocks) at 1440, 768, 390, 360 and 320 px, Italian and English | buttons inside the screen, no overlap, no clipped label |
 | `qa/qa-site.cjs` with axe-core, 11 pages | 0 FAIL, 0 NOTE |
-| `reviewer` | REVIEW_RESULT |
+| `reviewer` | PASS on the second verdict (below) |
 
 Seen and left alone (not part of this fix, also on `main`): at 320 px wide the Dove siamo page scrolls
 sideways by 7 px because the map label "Basilica di San Francesco" runs past the edge. It does not happen
@@ -159,3 +159,20 @@ from 340 px up. Reported to the founder.
 
 Not checked: the live site itself (the address `www.osteriadeirossi.it` cannot be reached from the build
 machine), a real WhatsApp conversation on the new number, real phones, Safari and Firefox.
+
+**Reviewer, first verdict: FAIL.** The built pages had no finding. One blocker and two should-fix items, all
+stale notes: the `copy.md` note on the phone bar still gave the WhatsApp accessible names with the landline;
+the `copy.md` note on the changed headings gave the heading without "o online"; the four booking answers in
+`seo.md` (the earlier specification kept in this folder) still said "allo stesso numero". Fixed by the lead,
+with the reviewer's notes: the Dove siamo first-screen lines in `seo-v3.md` and `design-v3.md` name "Prenota
+online"; the audit question is marked answered; the profile line keeps only the founder's fact and the lead's
+decision moved to `clients/osteria-dei-rossi/context.md`. After these edits the rebuilt `site/` was
+byte-identical to the reviewed build.
+
+**Reviewer, second verdict: PASS.** Facts verified 10, unsupported 0.
+
+Raised by the reviewer and not part of this fix: the owner's off-site kit
+(`../../2026-11-24-website/seo-offsite.md`) still says WhatsApp is on the landline in the Google Business
+Profile descriptions, one question and two review replies, and says no online booking exists. It sits in the
+folder the founder asked to keep unchanged and its new wording depends on whether the mobile number may be
+written out, so it is reported to the founder as the next step.
