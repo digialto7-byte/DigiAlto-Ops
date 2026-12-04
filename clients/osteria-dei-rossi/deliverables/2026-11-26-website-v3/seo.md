@@ -374,8 +374,8 @@ Ten questions, same order in both languages. The visible text and the FAQPage ma
 - Rests on: Offer, "Opening hours for the public" (founder's answers, chat 2026-11-24).
 
 **3. How to book**
-- IT. Domanda: `Come si prenota?` Risposta: `Si prenota per telefono allo +39 0577 287592 o su WhatsApp allo stesso numero; il pulsante Prenota del sito offre entrambe le possibilità.`
-- EN. Question: `How do I book a table?` Answer: `You can book by phone on +39 0577 287592 or on WhatsApp on the same number; the Book a table button on this site offers both.`
+- IT. Domanda: `Come si prenota?` Risposta: `Si prenota per telefono allo +39 0577 287592, su WhatsApp oppure online; il pulsante Prenota del sito porta a tutte e tre le possibilità.`
+- EN. Question: `How do I book a table?` Answer: `You can book by phone on +39 0577 287592, on WhatsApp or online; the Book a table button on this site leads to all three.`
 - Rests on: Offer, "Booking channel".
 
 **4. House dishes**
@@ -604,7 +604,7 @@ Since 2023 Google shows FAQ rich results only for a small set of authoritative s
       "name": "Come si prenota?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Si prenota per telefono allo +39 0577 287592 o su WhatsApp allo stesso numero; il pulsante Prenota del sito offre entrambe le possibilità."
+        "text": "Si prenota per telefono allo +39 0577 287592, su WhatsApp oppure online; il pulsante Prenota del sito porta a tutte e tre le possibilità."
       }
     },
     {
@@ -698,7 +698,7 @@ Since 2023 Google shows FAQ rich results only for a small set of authoritative s
       "name": "How do I book a table?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You can book by phone on +39 0577 287592 or on WhatsApp on the same number; the Book a table button on this site offers both."
+        "text": "You can book by phone on +39 0577 287592, on WhatsApp or online; the Book a table button on this site leads to all three."
       }
     },
     {
@@ -1156,7 +1156,7 @@ Run the list on the built output, not on the source.
 - [ ] Exactly one `<h1>` per page, in the HTML at first paint, not created by script, not animated in. Headings follow a logical outline with no skipped levels.
 - [ ] `<html lang="it">` on Italian pages and `<html lang="en">` on English pages (hreflang `en`).
 - [ ] The seven stops are `<section>` elements with the fixed ids `porta`, `via`, `sala`, `tavola`, `cantina`, `contrada`, `prenota`, plus `domande`; menu section ids as in 2.3. A skip link is the first focusable element.
-- [ ] Phone shown as `+39 0577 287592` with `href="tel:+390577287592"`; WhatsApp link `https://wa.me/390577287592`; the visible NAP block is identical on every page footer.
+- [ ] Phone shown as `+39 0577 287592` with `href="tel:+390577287592"`; WhatsApp link `https://wa.me/393887587145` (the mobile number given by the founder on 2026-12-04; the phone stays the landline); the visible NAP block is identical on every page footer.
 - [ ] Footer carries the legal line from the profile identity lines (ML SNC DI LANARO E FRESI, P. IVA IT00354250524). Confirm with the founder (section 10).
 
 **Images**

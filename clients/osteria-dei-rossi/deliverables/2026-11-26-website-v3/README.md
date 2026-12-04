@@ -16,8 +16,9 @@ Internal hand-over note for this deliverable folder. Version 2 is kept untouched
   then make one small move (steam over the bowl, the steelyard tipping, the cantuccio dipping, and so on);
   icons at the menu's section headings; the Siena skyline along the footer.
 - **Transitions.** Pages change with a short arch wipe where the browser supports it; headings rise in two lines.
-- **Booking.** "Prenota un tavolo"; WhatsApp opens with a prefilled message; the phone bar says what each
-  button does.
+- **Booking.** "Prenota un tavolo"; WhatsApp opens with a prefilled message, on the osteria's mobile number
+  (the call buttons stay on the landline); "Prenota online" opens the online booking page; the phone bar
+  says what each button does.
 - **Sharing and search.** One share picture per page type; every dish and every food chapter has its own
   address (`links.md`); the home page and the menu page no longer repeat each other.
 - **The arrow** of the buttons lost the small loop that read as a dot.
@@ -97,5 +98,5 @@ Figtree (SIL Open Font Licence), all served from the site itself. Photos and log
 ## Going live
 
 As in the version 2 hand-over note (`../2026-11-24-website/README.md`, "Going live"), with this folder's
-`site/`. The founder decides which version goes online. Open questions: `design-v3.md` section 10,
+`site/`. Version 3 is the one the founder put online (2026-11-27, `clients/osteria-dei-rossi/lead-handoff.md`). Open questions: `design-v3.md` section 10,
 `seo-v3.md` section 9 and `clients/osteria-dei-rossi/context.md`.

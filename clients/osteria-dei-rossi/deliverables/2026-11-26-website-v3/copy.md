@@ -57,15 +57,15 @@ Sources: profile.md (including "Welcome, food and wine (website version 2, 2026-
 - call_label: Prenota: chiama
 - whatsapp_label: Prenota su WhatsApp
 - call_aria: Prenota: chiama l'osteria al numero +39 0577 287592
-- whatsapp_aria: Prenota su WhatsApp al numero +39 0577 287592
+- whatsapp_aria: Prenota su WhatsApp al numero +39 388 758 7145
 
 **EN**
 - call_label: Book: call
 - whatsapp_label: Book on WhatsApp
 - call_aria: Book: call the osteria on +39 0577 287592
-- whatsapp_aria: Book on WhatsApp, number +39 0577 287592
+- whatsapp_aria: Book on WhatsApp, number +39 388 758 7145
 
-**Facts used:** phone +39 0577 287592 and WhatsApp on the same number (profile.md, Identity; Offer, booking channel).
+**Facts used:** phone +39 0577 287592; WhatsApp on its own mobile number, +39 388 758 7145 (profile.md, Identity; Offer, booking channel). By the lead's decision that number appears only in the WhatsApp link and in that link's accessible name, never as visible text or as a number to call (`clients/osteria-dei-rossi/context.md`; the founder is asked to confirm).
 
 ### global-rail
 **IT**
@@ -485,15 +485,16 @@ Sources: profile.md (including "Welcome, food and wine (website version 2, 2026-
 - call_label: Call +39 0577 287592
 - whatsapp_label: Message on WhatsApp
 
-**Facts used:** booking by phone +39 0577 287592 and by WhatsApp on the same number (profile.md, Offer, booking channel).
+**Facts used:** booking by phone +39 0577 287592, by WhatsApp on its own mobile number (in the link only) and on the online booking page (profile.md, Offer, booking channel; online booking page). The online button uses `prenota.btn_online`.
 
 ### prenota
 **IT**
 - h2_line1: Prenota un tavolo
-- h2_em: *per telefono o WhatsApp*
-- lead: Il numero è lo stesso: scegliete se parlarci o scriverci.
+- h2_em: *per telefono, WhatsApp o online*
+- lead: Scegliete come preferite: parlarci, scriverci o prenotare online.
 - btn_call: Chiama +39 0577 287592
 - btn_whatsapp: Scrivi su WhatsApp
+- btn_online: Prenota online
 - hours_title: Orari
 - hours_row_1: Martedì–sabato · 12:30–15:00 e 19:00–22:30
 - hours_row_2: Domenica · 12:30–15:00, solo pranzo
@@ -503,10 +504,11 @@ Sources: profile.md (including "Welcome, food and wine (website version 2, 2026-
 
 **EN**
 - h2_line1: Book a table
-- h2_em: *by phone or WhatsApp*
-- lead: The number is the same: choose whether to talk to us or write to us.
+- h2_em: *by phone, WhatsApp or online*
+- lead: Choose whichever suits you: talk to us, write to us or book online.
 - btn_call: Call +39 0577 287592
 - btn_whatsapp: Message on WhatsApp
+- btn_online: Book online
 - hours_title: Opening hours
 - hours_row_1: Tuesday to Saturday · 12:30–15:00 and 19:00–22:30
 - hours_row_2: Sunday · 12:30–15:00, lunch only
@@ -514,7 +516,7 @@ Sources: profile.md (including "Welcome, food and wine (website version 2, 2026-
 - hours_note: Hours may change: please call to confirm.
 - link_dove: Where we are and how to get here
 
-**Facts used:** booking by phone +39 0577 287592 and by WhatsApp on the same number (profile.md, Offer, booking channel); hours and the call-to-confirm rule (Offer, opening hours). The full hours stand here once on the home page.
+**Facts used:** booking by phone +39 0577 287592, by WhatsApp on its own mobile number (in the link only) and on the online booking page, live since 2026-11-27 (profile.md, Offer, booking channel; online booking page); hours and the call-to-confirm rule (Offer, opening hours). The full hours stand here once on the home page.
 
 ## MENU PAGE
 
@@ -852,8 +854,8 @@ Slots of version 2 that no longer exist. The builder must not render them on the
 - Headings: each h1/h2/h3 is two slots, line 1 upright and the `*italic*` completion on its own line. No full stop in any heading, kicker, label, caption or button. Sentence slots (body, lead, intro, notes, hours_note, positioning_line, the `perche` facts, `address_line`) keep their full stops where written. In `tavola` and `dispensa` the h3 slots are `<block>_h3_line1` and `<block>_h3_em`.
 - The home page has no dish row, no price and no menu quote. The dish row format (`name | line | price | badge`) is gone from the home page; the menu page is generated from the menu source, not from this deck.
 - English prices are written "2.50 €" (menu page only). Italian dish names stay in Italian in both languages.
-- `global-nav` `whatsapp_text`: the message that opens prefilled in WhatsApp (`https://wa.me/390577287592?text=` plus the URL-encoded text of the page's language). Every WhatsApp link on the site uses it. The `___` blanks are for the guest to fill in.
-- `global-cta-bar` `call_label` and `whatsapp_label` are the new phone-bar labels ("Prenota: chiama" 15 characters, "Prenota su WhatsApp" 19; EN "Book: call" and "Book on WhatsApp" 16). The two `*_aria` slots now start with the visible label (WCAG 2.5.3, label in name) and then add the number: IT "Prenota: chiama l'osteria al numero +39 0577 287592" and "Prenota su WhatsApp al numero +39 0577 287592"; EN "Book: call the osteria on +39 0577 287592" and "Book on WhatsApp, number +39 0577 287592".
+- `global-nav` `whatsapp_text`: the message that opens prefilled in WhatsApp (`https://wa.me/393887587145?text=` plus the URL-encoded text of the page's language). Every WhatsApp link on the site uses it. The `___` blanks are for the guest to fill in.
+- `global-cta-bar` `call_label` and `whatsapp_label` are the new phone-bar labels ("Prenota: chiama" 15 characters, "Prenota su WhatsApp" 19; EN "Book: call" and "Book on WhatsApp" 16). The two `*_aria` slots now start with the visible label (WCAG 2.5.3, label in name) and then add the number: IT "Prenota: chiama l'osteria al numero +39 0577 287592" and "Prenota su WhatsApp al numero +39 388 758 7145"; EN "Book: call the osteria on +39 0577 287592" and "Book on WhatsApp, number +39 388 758 7145". The call names carry the landline; the WhatsApp names carry the WhatsApp number, which is the mobile since 2026-12-04.
 - `porta` new slots: `address_line` (text under the lead, with the "Piazza del Campo" walk), `directions_link` (text link beside it to the Maps URL), `phone_line` (the number as a `tel:+390577287592` link with its lead-in). The h1 is unchanged. `cta_primary` is now "Prenota un tavolo" in Italian; `opening_short` now names lunch and dinner.
 - `perche` (new section): `kicker` over four lines, `fact_1` to `fact_4`, one icon each: `fact_1` icon-porta, `fact_2` icon-torre, `fact_3` icon-volta, `fact_4` the fiorentina icon (as built; design-v3.md section 5 named icon-tagliere). This is the only place with the Gambero Rosso line. On phones two by two.
 - `casa`: `quote`, `quote_it`, `quote_source`, `h2_*`, `body_*` as before (the large Bodoni quote; on the English pages `quote_it` shows the verbatim Italian line). Pinned gallery: `gallery_kicker` (small line above the caption, with the lantern icon), `gallery_caption_1` to `gallery_caption_4` for the photos `sala-bancone-vista-cucina`, `lanterna-ferro-battuto`, `fotografie-storiche-siena-contrada`, `amaro-al-bancone` in that order (also the `figure` captions of the no-JavaScript state), `gallery_progress` (pattern for the four arch buttons, `{n}` and `{total}` are replaced; use it as the button's accessible name), `gallery_exit` (link to `#contrada`). The three old strip captions are gone.
@@ -864,16 +866,16 @@ Slots of version 2 that no longer exist. The builder must not render them on the
 - `fiorentina`: `h3_line1`, `h3_em`, `body`, `link` (renamed from `cta`; goes to the fiorentina entry of `/menu/#griglia`). In the place of the price line goes the steelyard drawing. There is no price and no meat-guide line here.
 - `dolce`: no row; `link_dolci` sits beside the dipping-cantuccio drawing.
 - `cantina`: `caption_door` and `caption_grotto` are the two large tiles of design-v3.md section 3; `caption_pour` is removed in version 3 (the pages do not use it). `wines_list` uses " · " between the three names. `cta` goes to `/vini/` (EN `/en/wine-list/`). The `menu-page` `wine_link` goes to the same page.
-- `strip` (new, desktop only, after the fiorentina band): `title` ("Prenota un tavolo" / "Book a table"), `call_label` (link `tel:+390577287592`), `whatsapp_label` (link to WhatsApp with the prefilled `whatsapp_text`). Phones keep the fixed bar.
-- `prenota`: heading "Prenota un tavolo / *per telefono o WhatsApp*"; the hours stand once in this block (`hours_title`, three rows, `hours_note`); `hours_note` is kept.
-- `dove-page`: `hero_hours` is one line with the days and the two services, `hero_hours_note` the call-to-confirm line beside it; the first screen shows address (`lead`), `btn_maps`, `btn_call`, a WhatsApp link and these two. `address_block`, `walk_line`, `parking_line`, `ztl_line` as before; `foot_title` and `car_title` are the two small titles of the "A piedi" and "In auto" blocks. The green hours band uses `hours_h2_line1` and `hours_h2_em` and the `prenota` slots (`link_dove` can be hidden there). `dove-page` h1: "Dove siamo / *a Siena, in Via dei Rossi*" and "Find us / *in Siena, on Via dei Rossi*". `address_block` uses " // " as the line break. `hours_compact` uses " / ". `map_labels` uses " | " between the seven labels.
-- Headings changed in version 3 (Italian old to new): pici "I pici / *una pasta del Senese*" to "Pici a Siena / *una pasta del Senese*"; dispensa "Cinta, tartufo, porcini / *e il resto della dispensa*" to "Cinta Senese, tartufo, porcini / *dalla dispensa dell'osteria*"; cantina "La grotta / *verso la cantina*" to "Vini toscani / *in cantina, oltre la grotta*"; prenota "Prenota / *per telefono o WhatsApp*" to "Prenota un tavolo / *per telefono o WhatsApp*". Unchanged: `porta` h1, casa, contrada, tavola, dolce.
+- `strip` (new, desktop only, after the fiorentina band): `title` ("Prenota un tavolo" / "Book a table"), `call_label` (link `tel:+390577287592`), `whatsapp_label` (link to WhatsApp with the prefilled `whatsapp_text`), then the online booking button (`prenota.btn_online`). Phones keep the fixed bar.
+- `prenota`: heading "Prenota un tavolo / *per telefono, WhatsApp o online*"; `btn_online` ("Prenota online" / "Book online") is the third button, to the online booking page, and the same slot is used in the strip, in the Dove siamo first screen and in the booking blocks of the menu and the wine list; `lead` no longer says the number is the same (WhatsApp has its own number since 2026-12-04); the hours stand once in this block (`hours_title`, three rows, `hours_note`); `hours_note` is kept.
+- `dove-page`: `hero_hours` is one line with the days and the two services, `hero_hours_note` the call-to-confirm line beside it; the first screen shows address (`lead`), `btn_maps`, `btn_call`, a WhatsApp link, the online booking button and these two. `address_block`, `walk_line`, `parking_line`, `ztl_line` as before; `foot_title` and `car_title` are the two small titles of the "A piedi" and "In auto" blocks. The green hours band uses `hours_h2_line1` and `hours_h2_em` and the `prenota` slots (`link_dove` can be hidden there). `dove-page` h1: "Dove siamo / *a Siena, in Via dei Rossi*" and "Find us / *in Siena, on Via dei Rossi*". `address_block` uses " // " as the line break. `hours_compact` uses " / ". `map_labels` uses " | " between the seven labels.
+- Headings changed in version 3 (Italian old to new): pici "I pici / *una pasta del Senese*" to "Pici a Siena / *una pasta del Senese*"; dispensa "Cinta, tartufo, porcini / *e il resto della dispensa*" to "Cinta Senese, tartufo, porcini / *dalla dispensa dell'osteria*"; cantina "La grotta / *verso la cantina*" to "Vini toscani / *in cantina, oltre la grotta*"; prenota "Prenota / *per telefono o WhatsApp*" to "Prenota un tavolo / *per telefono o WhatsApp*", and then to "Prenota un tavolo / *per telefono, WhatsApp o online*" when the online booking button went live (2026-11-27). Unchanged: `porta` h1, casa, contrada, tavola, dolce.
 - `casa` `quote`/`quote_it`: show once on the Italian pages.
 - `vini-page`: the three `note_*` lines sit under the "Chianti", "Montepulciano" and "Montalcino" headings of the list; the rest of the list, wines and producers are generated from `sources/wine-list-2026-11-25.json`, never typed in a template, and carry no prices. `note_prices`, `note_glass`, `note_names` go in the notes block at the end of the list. `h1` carries "carta dei vini" and "Siena" (IT) and "wine list" and "Siena" (EN).
 - Menu page h1: "Il menù dell'osteria / *a Siena*" and "The osteria's menu / *in Siena*". The menu page and the wine-list page each end with a food or wine questions heading (`faq_h2_*`), whose questions come from the SEO file.
 - Intros: `menu-intro` and `vini-intro` slots are overlay text only; `skip` is the visible button, `label` the aria-label of the animation. `global-intro` is still the gate. All three share the session-storage entry described in `privacy`.
 - Privacy: slots `h1`, then `p1_title`/`p1_text` to `p6_title`/`p6_text`; `p6_text` is dated 25 November 2026. Flag the page for the founder's legal check before launch.
-- Link destinations: Prenota opens the panel with `tel:+390577287592` and `https://wa.me/390577287592`; `link_maps`, `btn_maps` and `directions_link` go to `https://maps.google.com/?cid=5066073290586870112`; footer social links are `https://www.instagram.com/osteriadeirossi/` and `https://www.facebook.com/osteriadeirossi`; `intro_skip` skips the gate animation; the 404 `link_home` goes to `/`.
+- Link destinations: Prenota leads to `#prenota`, with `tel:+390577287592`, `https://wa.me/393887587145` and the online booking page `https://app.digialto.com/prenota/osteria-dei-rossi`; `link_maps`, `btn_maps` and `directions_link` go to `https://maps.google.com/?cid=5066073290586870112`; footer social links are `https://www.instagram.com/osteriadeirossi/` and `https://www.facebook.com/osteriadeirossi`; `intro_skip` skips the gate animation; the 404 `link_home` goes to `/`.
 - `menu-page` `faq_pici_link`: a line under the FAQ block; it goes to the home page's pici chapter, `/#pici` (EN `/en/#pici`).
 - `vini-page` `drinks_link`: a text link in the notes block at the end of the list, after `note_glass`; it goes to `/menu/#bevande` (EN `/en/menu/#bevande`).
 - `dove-page` `closing_link_story`, `closing_link_menu`, `closing_link_wine`: three text links in the closing block of the Dove siamo page; they go to `/` (EN `/en/`), `/menu/` (EN `/en/menu/`) and `/vini/` (EN `/en/wine-list/`).

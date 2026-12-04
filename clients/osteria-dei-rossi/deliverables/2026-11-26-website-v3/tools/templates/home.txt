@@ -325,6 +325,7 @@
     <div class="strip__actions">
       <a class="btn" href="tel:+390577287592">{{c:strip.call_label}} {{arrow}}</a>
       <a class="btn btn--line" href="{{u:wa}}" target="_blank" rel="noopener">{{c:strip.whatsapp_label}} {{arrow}}</a>
+      <a class="btn btn--line" href="{{u:online}}">{{c:prenota.btn_online}} {{arrow}}</a>
     </div>
   </div>
 </div>
@@ -402,6 +403,7 @@
       <div class="prenota__actions" data-reveal>
         <a class="btn btn--light" href="tel:+390577287592">{{c:prenota.btn_call}} {{arrow}}</a>
         <a class="btn btn--line" href="{{u:wa}}" target="_blank" rel="noopener">{{c:prenota.btn_whatsapp}} {{arrow}}</a>
+        <a class="btn btn--line" href="{{u:online}}">{{c:prenota.btn_online}} {{arrow}}</a>
       </div>
       <p data-reveal><a class="link link--light" href="{{u:dove}}">{{c:prenota.link_dove}} {{arrow}}</a></p>
     </div>

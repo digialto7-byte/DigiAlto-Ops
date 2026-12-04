@@ -103,7 +103,7 @@ Internal (English). Client `osteria-dei-rossi`. 2026-11-26. Author: strategist. 
 
 ## 7. Questions for the founder (only those that change the plan)
 
-1. Is WhatsApp (Business) active on +39 0577 287592? Who answers, and when? This decides the prefilled text and the expectation line.
+1. Is WhatsApp (Business) active on +39 0577 287592? Who answers, and when? This decides the prefilled text and the expectation line. (Answered by the founder on 2026-12-04: WhatsApp is not on the landline; it has its own mobile number, recorded in the profile. Who answers and when is still open.)
 2. Table QR codes: where do they point today, and who controls `menu.osteriadeirossi.it`? Should the tables point to `/menu/#antipasti` on the new site, and do printed codes already exist?
 3. Palio days and holidays: is the osteria open, and with which hours? Without an answer, seasonal posts stay on the evergreen `#contrada`.
 4. Do hotels or guides refer guests today? Do you want a small printed card with a QR to `/en/find-us/`?

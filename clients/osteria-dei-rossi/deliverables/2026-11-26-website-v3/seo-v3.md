@@ -126,9 +126,9 @@ Changed from version 2: meta description and Open Graph description (the page no
 | Field | Value |
 |---|---|
 | Meta title (57) | `Osteria dei Rossi | Osteria a Siena: pici e cucina senese` |
-| Meta description (148) | `Osteria dei Rossi, Via dei Rossi 79/81, Siena: cucina senese con radici medievali, pici e cinghiale in dolceforte. Prenota al telefono o su WhatsApp.` |
+| Meta description (157) | `Osteria dei Rossi, Via dei Rossi 79/81, Siena: cucina senese con radici medievali, pici e cinghiale in dolceforte. Prenota al telefono, su WhatsApp o online.` |
 | Open Graph title | `Osteria dei Rossi | Si mangia come a casa, a Siena` |
-| Open Graph description | `Un'osteria dentro le mura di Siena, in Via dei Rossi 79/81: la storia, la sala e la cucina senese. Prenota al telefono o su WhatsApp.` |
+| Open Graph description | `Un'osteria dentro le mura di Siena, in Via dei Rossi 79/81: la storia, la sala e la cucina senese. Prenota al telefono, su WhatsApp o online.` |
 | Open Graph image | `og-home.jpg` |
 | Open Graph image alt | `Ingresso dell'osteria in Via dei Rossi a Siena: muro di mattoni, persiane verdi, ombrelloni crema e tavoli sulla strada` |
 | Twitter image | `og-home.jpg` |
@@ -144,9 +144,9 @@ Heading outline (ids are frozen, same on the English page; the visible words are
 | Field | Value |
 |---|---|
 | Meta title (59) | `Osteria dei Rossi | Osteria in Siena: pici and Sienese food` |
-| Meta description (144) | `Osteria dei Rossi, Via dei Rossi 79/81, Siena: Sienese cooking with medieval roots, pici and wild boar in dolceforte. Book by phone or WhatsApp.` |
+| Meta description (152) | `Osteria dei Rossi, Via dei Rossi 79/81, Siena: Sienese cooking with medieval roots, pici and wild boar in dolceforte. Book by phone, WhatsApp or online.` |
 | Open Graph title | `Osteria dei Rossi | Eat as if at home, in Siena` |
-| Open Graph description | `An osteria inside Siena's walls, at Via dei Rossi 79/81: the story, the room and Sienese cooking. Book by phone or WhatsApp.` |
+| Open Graph description | `An osteria inside Siena's walls, at Via dei Rossi 79/81: the story, the room and Sienese cooking. Book by phone, WhatsApp or online.` |
 | Open Graph image | `og-home.jpg` |
 | Open Graph image alt | `Entrance of the osteria in Via dei Rossi, Siena: brick wall, green shutters, cream parasols and tables on the street` |
 | Twitter image | `og-home.jpg` |
@@ -345,7 +345,7 @@ Version 1 questions 1, 2, 3, 6 and 7. No link target is inside an answer, so no 
       "name": "Come si prenota?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Si prenota per telefono allo +39 0577 287592 o su WhatsApp allo stesso numero; il pulsante Prenota del sito offre entrambe le possibilità. Gli orari possono cambiare, quindi conviene chiamare per conferma."
+        "text": "Si prenota per telefono allo +39 0577 287592, su WhatsApp oppure online; il pulsante Prenota del sito porta a tutte e tre le possibilità. Gli orari possono cambiare, quindi conviene chiamare per conferma."
       }
     },
     {
@@ -353,7 +353,7 @@ Version 1 questions 1, 2, 3, 6 and 7. No link target is inside an answer, so no 
       "name": "Ci sono tavoli all'aperto?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sì, davanti all'ingresso ci sono tavoli sulla strada, con ombrelloni color crema. L'ingresso è in Via dei Rossi 79/81, a Siena, dentro le mura. Per prenotare chiamate lo +39 0577 287592 o scrivete su WhatsApp allo stesso numero."
+        "text": "Sì, davanti all'ingresso ci sono tavoli sulla strada, con ombrelloni color crema. L'ingresso è in Via dei Rossi 79/81, a Siena, dentro le mura. Per prenotare chiamate lo +39 0577 287592, scrivete su WhatsApp o prenotate online."
       }
     },
     {
@@ -399,7 +399,7 @@ Version 1 questions 1, 2, 3, 6 and 7. No link target is inside an answer, so no 
       "name": "How do I book a table?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You can book by phone on +39 0577 287592 or on WhatsApp on the same number; the Book a table button on this site offers both. Hours can change, so it is best to call to confirm."
+        "text": "You can book by phone on +39 0577 287592, on WhatsApp or online; the Book a table button on this site leads to all three. Hours can change, so it is best to call to confirm."
       }
     },
     {
@@ -407,7 +407,7 @@ Version 1 questions 1, 2, 3, 6 and 7. No link target is inside an answer, so no 
       "name": "Are there outdoor tables?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, there are tables on the street outside the door, under cream parasols. The entrance is at Via dei Rossi 79/81 in Siena, inside the city walls. To book, call +39 0577 287592 or write on WhatsApp on the same number."
+        "text": "Yes, there are tables on the street outside the door, under cream parasols. The entrance is at Via dei Rossi 79/81 in Siena, inside the city walls. To book, call +39 0577 287592, write on WhatsApp or book online."
       }
     },
     {
@@ -630,7 +630,7 @@ Version 1 question 10, rewritten for the wine list, plus one new question. Rests
 
 ## J. JSON-LD for the pages
 
-Rules as in `seo.md` section 6: values from the profile only; no `aggregateRating`, no `review`, no `priceRange`, no geo, no email, no allergens, no wine prices, no `ReserveAction` (there is no online booking; a `tel:` target is not a reservation action). **No price, `Offer`, `MenuItem` or `Menu` node on the home page.** `@id`s are stable: `https://www.osteriadeirossi.it/#restaurant`, `…/#website`, `…/en/#website`, and the new `…/#webpage`, `…/en/#webpage`, `…/#primaryimage`, `…/en/#primaryimage`, `…/vini/#webpage`, `…/en/wine-list/#webpage`, `…/menu/#webpage`, `…/en/menu/#webpage`. The Restaurant node is identical on the Italian and the English home page. The Restaurant entity lives only on the home pages; the other pages point to it by `@id`. The founder (Giuseppe «Beppe» Carrieri) is not marked up (section 9).
+Rules as in `seo.md` section 6: values from the profile only; no `aggregateRating`, no `review`, no `priceRange`, no geo, no email, no allergens, no wine prices, no `ReserveAction` (the online booking page, live since 2026-11-27, is linked as a plain button and is not declared in the schema in this version; a `tel:` target is not a reservation action). **No price, `Offer`, `MenuItem` or `Menu` node on the home page.** `@id`s are stable: `https://www.osteriadeirossi.it/#restaurant`, `…/#website`, `…/en/#website`, and the new `…/#webpage`, `…/en/#webpage`, `…/#primaryimage`, `…/en/#primaryimage`, `…/vini/#webpage`, `…/en/wine-list/#webpage`, `…/menu/#webpage`, `…/en/menu/#webpage`. The Restaurant node is identical on the Italian and the English home page. The Restaurant entity lives only on the home pages; the other pages point to it by `@id`. The founder (Giuseppe «Beppe» Carrieri) is not marked up (section 9).
 
 ### J.1 Home, Italian
 
@@ -1088,7 +1088,7 @@ Menu dish ids: every dish on `/menu/` and `/en/menu/` has one id, the slug of th
 | Header, every page | `/menu/` | Prices and the whole menu |
 | Header, every page | `/vini/` · `/en/wine-list/` | The wine list |
 | Header, every page | `/dove-siamo/` · `/en/find-us/` | Address, how to arrive, hours |
-| Header (filled booking button) and booking strip, every page | `#prenota` of the page, or call and WhatsApp in place | Book a table |
+| Header (filled booking button) and booking strip, every page | `#prenota` of the page (call, WhatsApp, online booking), or the same actions in place | Book a table |
 | Footer, every page | `/vini/` · `/en/wine-list/` | The wine list |
 | Footer, every page | `/dove-siamo/` · `/en/find-us/` | Address and directions |
 | Footer, every page | `/privacy/` · `/en/privacy/` | Privacy notice |
@@ -1110,7 +1110,7 @@ Menu dish ids: every dish on `/menu/` and `/en/menu/` has one id, the slug of th
 | Home `#spaghetti` | `/menu/#spaghetti-alla-chitarra-con-sugo-dell-osteria` (fallback `#primi`) | The dish "in menù dal 1992" |
 | Home `#taglieri` | `/menu/#antipasti` | The boards and their prices, among the starters |
 | Home `#fiorentina` | `/menu/#bistecca-alla-fiorentina` (fallback `#griglia`) | Price per 100 g and the by-weight rule |
-| Home, booking strip after `#fiorentina` (desktop) | `tel:+390577287592` · WhatsApp with the prefilled message | Book without scrolling to the end |
+| Home, booking strip after `#fiorentina` (desktop) | `tel:+390577287592` · WhatsApp with the prefilled message · the online booking page (external) | Book without scrolling to the end |
 | Home `#dolce` | `/menu/#dolci` | All the desserts on the menu |
 | Home `#cantina`, button | `/vini/` · `/en/wine-list/` | The wine list |
 | Home `#prenota` | `/dove-siamo/` · `/en/find-us/` | Where we are and how to get here |
@@ -1121,7 +1121,7 @@ Menu dish ids: every dish on `/menu/` and `/en/menu/` has one id, the slug of th
 | Wine list, notes | `/menu/` · `/en/menu/` | The menu with prices |
 | Wine list, notes | `/menu/#bevande` · `/en/menu/#bevande` | Wines by the glass and other drinks |
 | Wine list, booking block | `/dove-siamo/` · `/en/find-us/` | Where we are |
-| Dove siamo, hero | Maps URL (external), `tel:`, WhatsApp | Directions, call, message |
+| Dove siamo, hero | Maps URL (external), `tel:`, WhatsApp, the online booking page (external) | Directions, call, message, book online |
 | Dove siamo, closing block | `/` · `/en/` | The story of the osteria |
 | Dove siamo, closing block | `/menu/` · `/en/menu/` | The menu with prices |
 | Dove siamo, closing block | `/vini/` · `/en/wine-list/` | The wine list |
@@ -1145,7 +1145,7 @@ Superseded rows of `seo.md` 4.2: "#cantina, wines → `/menu/#bevande`", "Menu, 
 8. **Core Web Vitals rules** (Lighthouse mobile 95 or more on the eight indexable pages above privacy, first visit and repeat visit; CLS under 0.1): LCP is the Home hero, the only preloaded image (`rel="preload" as="image" fetchpriority="high"`; no new preloads); the gate overlay never delays the h1 or the hero paint. Layout: every image has `width` and `height` or a fixed `aspect-ratio`; the gallery stage has a fixed height (`100svh` or aspect-ratio) and its scroll space is set in CSS, not JS; fonts are preloaded as before. INP: animate only `transform` and `opacity`; no `scroll` handler that reads layout; few `will-change` elements; no long task on load. Icons: inline SVG, `aria-hidden`, reused with `<use>` where possible, no icon font. Weight: each gallery AVIF at most about 150 KB at the served size; added CSS about 8 KB and script about 6 KB at most; no library. Page transitions: cross-document View Transitions as a progressive enhancement, under 300 ms, skipped on hash links and on the language switch, never fading in the LCP element.
 9. **Share previews.** Create `og-home.jpg`, `og-menu.jpg`, `og-vini.jpg` and `og-dove-siamo.jpg` in `/assets/img/` (1200×630 JPEG, each under about 300 KB, from the photos named in section 2, no text, no price). Write `og:image` (absolute URL), `og:image:alt`, `og:image:width`, `og:image:height`, `og:image:type` and `twitter:image` from the three new rows of each page spec; the Italian and English twins share the file. Privacy pages use `og-home.jpg` and its Italian or English alt of P.1 or P.2. Twitter card type stays `summary_large_image`. Test by sharing each URL in WhatsApp.
 10. **Wine list outline:** `h1` (`La carta dei vini`); `h2` for the three groups (`Vini rossi`, `Vini bianchi`, `Rosé e bollicine`); `h3` for the seven areas inside the reds; a final `h2` for the questions (`Domande sul vino`) with the questions as `<details>` and `<summary>` (the summary is not a heading); the booking block `#prenota` closes the page. No price anywhere, not in alt, title attributes, `data-` attributes or markup.
-11. **Dove siamo outline:** `h1`; `h2` for the street (`#via`), the map (`#mappa`), hours and booking (`#prenota`) and the questions (`#domande`); `h3` for the two blocks beside the map ("A piedi" / "In auto"; "On foot" / "By car"). The address, the directions and the car-park text are real HTML text, never only inside the SVG map. A text link to the Google Maps URL sits right above the map; the map itself is a drawing, not a link and not an embed. The first screen carries the address, Come arrivare, Chiama, WhatsApp and one line of days and hours.
+11. **Dove siamo outline:** `h1`; `h2` for the street (`#via`), the map (`#mappa`), hours and booking (`#prenota`) and the questions (`#domande`); `h3` for the two blocks beside the map ("A piedi" / "In auto"; "On foot" / "By car"). The address, the directions and the car-park text are real HTML text, never only inside the SVG map. A text link to the Google Maps URL sits right above the map; the map itself is a drawing, not a link and not an embed. The first screen carries the address, Come arrivare, Chiama, WhatsApp, Prenota online and one line of days and hours.
 12. **Home outline:** as in P.1. No FAQ block and no `#domande` on the Home. The Menu page ends with `h2` `Domande sul menù` before `#prenota`; each dish name on the Menu is an `h3` with its id.
 13. **Images of the second set** are 3:2 (JPEG fallback 720×480, AVIF 480, 720, 960, 1280, 1600). Write `width="720" height="480"` and CSS `aspect-ratio: 3 / 2`. `sizes` are checked against the real layout of version 3. Every image outside the first viewport of a phone is `loading="lazy"` and `decoding="async"`; do not lazy-load anything inside it.
 14. **Alt text:** rows 21 to 34 of section A, rows 1 to 20 of `seo.md` section 3 (the four gallery photos are rows 4, 13, 9 and 6; no override), and the decorative drawings with empty `alt` or `aria-hidden`. Alt is never a copy of the visible caption.
@@ -1172,7 +1172,7 @@ None of these is invented in this file.
 4. **Truffle wording.** The home page `#tartufo` and the founder's caption say "tartufo fresco, tutto l’anno"; the menu dish is "Tagliatelle al Tartufo di Stagione". Confirm that both can stand together, or choose one. Until then the home copy must not combine the two in one sentence.
 5. **The gran tagliere.** Is the gran tagliere photo the Tagliere del Cacciatore of the menu? The `#taglieri` block and the link to the menu depend on it.
 6. **Pici al ragù di cinghiale.** The profile and the founder's photo caption say pici al ragù di cinghiale; the live menu lists tagliatelle al ragù di cinghiale. The home page may name the pici dish; confirm whether it is a menu dish before any link to it.
-7. **WhatsApp on the landline.** The profile says the booking channel is WhatsApp on +39 0577 287592; confirm the number answers WhatsApp (the prefilled message depends on it). No reply time is promised anywhere.
+7. **WhatsApp number (answered 2026-12-04).** The founder gave the WhatsApp number: the mobile +39 388 758 7145, used in the WhatsApp link only (`https://wa.me/393887587145`). The phone, the NAP block and the schema keep the landline +39 0577 287592. No reply time is promised anywhere.
 8. **Larger originals for the gallery:** the lantern, the wall photographs and the amaro photo (the files are small for a frame of about 600 by 750 px). The alt texts stand either way.
 9. **Walking time from the San Francesco car park, ZTL hours, permits and Palio-day access.** The "By car" block says only what the profile says (car park, escalators, ZTL, "check the rules"). No tariff. Palio-day and holiday opening hours are also unknown.
 10. **Distances.** The only approved distance is "Piazza del Campo about 5 minutes on foot". No metres, no walking time to the Basilica (it is "at the end of the street").
