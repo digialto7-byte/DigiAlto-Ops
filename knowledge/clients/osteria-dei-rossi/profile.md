@@ -40,7 +40,7 @@ updated: 2026-11-25
 - Full live menu (items, prices, allergen numbers 1–14) for the app: see the source; per-item prices and allergens are for the app's menu import only after the founder and chef confirm them [unverified] (src: sources/menu-live-2026-11-11.md)
 - Opening hours for the public: Tuesday to Saturday lunch 12:30–15:00 and dinner 19:00–22:30; Sunday lunch only, 12:30–15:00; closed on Sunday evening and on Monday. Hours are subject to change: the website says so and asks guests to call to confirm (src: founder's answers in chat 2026-11-24)
 - Internal service window for the app: 11:00–24:00 [unverified] (src: sources/prd-2026-10-21.md)
-- Booking channel: by phone on +39 0577 287592 (tel:+390577287592) and by WhatsApp on the same number (https://wa.me/390577287592); the "Prenota" button offers both. It can switch to the online booking page when that goes live (src: founder's answer in chat 2026-11-24)
+- Booking channel: by phone on +39 0577 287592 (tel:+390577287592) and by WhatsApp on the mobile number +39 388 758 7145 (https://wa.me/393887587145); the "Prenota" button leads to both and to the online booking page of the next line (src: founder's answer in chat 2026-11-24; WhatsApp number given by the founder in chat 2026-12-04, after the founder reported that the WhatsApp button opened the landline, which was the number recorded until then)
 - Online booking page (Costì): https://app.digialto.com/prenota/osteria-dei-rossi, live and tested end to end by the founder on 2026-11-27; added as a third option next to phone and WhatsApp, which stay (src: founder in the lead chat, 2026-11-27)
 
 ## Audience
