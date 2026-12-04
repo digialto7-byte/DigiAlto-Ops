@@ -109,3 +109,53 @@ specialist's interleaved runs gave the same spread for the build without the new
 Not checked: real phones, Safari and Firefox (Chromium only, so the page-to-page arch wipe and the sticky
 gallery were not seen in Safari), screen readers, Google's Rich Results test, field data. No separate code
 review of `site/main.js` and the build tools was run.
+
+## V3 after going live: the WhatsApp number (2026-12-04)
+
+Version 3 is the version the founder put online on 2026-11-27, with the "Prenota online" button
+(`clients/osteria-dei-rossi/lead-handoff.md`).
+
+**The founder's report (chat, 2026-12-04):** the WhatsApp booking button opens the landline.
+Cause: the profile recorded WhatsApp "on the same number" as the phone (the founder's answer of 2026-11-24),
+so all 32 WhatsApp links pointed to the landline +39 0577 287592. The founder gave the WhatsApp number:
+the mobile +39 388 758 7145. The profile now records it (Offer, booking channel).
+
+**Found on the way:** the "Prenota online" button, the heading "per telefono, WhatsApp o online" and the two
+home descriptions had been written into the built pages only. The deck, the SEO specification and the
+templates did not have them, so a rebuild removed the button. They are now in the sources
+(`copy.md` `prenota.btn_online` and `prenota.h2_em`, `seo-v3.md` section 2, `tools/templates/`, the
+`online` address in `tools/build_pages.py`). Check: rebuilt with the old number, the pages matched `main`
+except four lines of indentation (`git diff -w` empty).
+
+| # | Change | By |
+|---|---|---|
+| 1 | Every WhatsApp link opens `https://wa.me/393887587145` with the prefilled message (32 links on 10 pages); the 45 call links stay on `tel:+390577287592`; the 12 online booking links are unchanged | lead |
+| 2 | The WhatsApp links' accessible names give the new number ("Prenota su WhatsApp al numero +39 388 758 7145" and its English twin) | lead |
+| 3 | `prenota.lead` no longer says the number is the same: "Scegliete come preferite: parlarci, scriverci o prenotare online." and its twin (home and Dove siamo, both languages) | copywriter |
+| 4 | The two Dove siamo answers that said "allo stesso numero" (how to book; outdoor tables), visible text and schema, both languages: phone with the landline, WhatsApp without a number, online booking. The lead shortened "online dalla pagina di prenotazione" to "oppure online" | copywriter, lead |
+| 5 | Notes brought up to date: `copy.md` (facts used, deck notes), `seo-v3.md` (description lengths 157 and 152, link table, the `ReserveAction` rule, open question 7 answered), `seo.md` checklist line, `links.md`, `README.md`, `design-v3.md` open questions | lead |
+
+Lead's decision: the mobile number is used in the WhatsApp link and in that link's accessible name only. It is
+not printed as visible text or as a number to call, and the phone, the address block and the schema keep the
+landline. The founder is asked to confirm.
+
+Not changed: `site/main.js`, the styles, the images, the 404 page (it has no WhatsApp link), version 2
+(kept as delivered; its WhatsApp links still open the landline).
+
+| Gate | Result |
+|---|---|
+| Build guards (`tools/build_pages.py`) | pass |
+| Links in the built pages | 32 WhatsApp links, all on the new number; 45 call links, all on the landline; 12 online booking links; no "stesso numero" / "same number" left |
+| `python3 scripts/check_deliverable.py` on the folder | 0 FAIL, 0 FLAG |
+| `python3 scripts/viewport_check.py` at 360 px | pass |
+| `python3 scripts/check_repo.py` | passes |
+| Lead's look at the booking blocks (home strip, home `#prenota`, Dove siamo first screen and `#prenota`, menu and wine list booking blocks) at 1440, 768, 390, 360 and 320 px, Italian and English | buttons inside the screen, no overlap, no clipped label |
+| `qa/qa-site.cjs` with axe-core, 11 pages | 0 FAIL, 0 NOTE |
+| `reviewer` | REVIEW_RESULT |
+
+Seen and left alone (not part of this fix, also on `main`): at 320 px wide the Dove siamo page scrolls
+sideways by 7 px because the map label "Basilica di San Francesco" runs past the edge. It does not happen
+from 340 px up. Reported to the founder.
+
+Not checked: the live site itself (the address `www.osteriadeirossi.it` cannot be reached from the build
+machine), a real WhatsApp conversation on the new number, real phones, Safari and Firefox.

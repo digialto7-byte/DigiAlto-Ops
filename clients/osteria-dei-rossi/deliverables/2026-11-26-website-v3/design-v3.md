@@ -127,7 +127,7 @@ From `audit/marketing.md` and `audit/seo.md`:
 - One share preview per page type (home, menu, wine list, Dove siamo): its own 1200 by 630 image, title,
   one line, `og:image:alt`, `twitter:image`. Images are made from existing photos, with no text on them.
 - Dove siamo is the page for Maps, hotels and guides: its first screen shows the address, Come arrivare,
-  Chiama, WhatsApp and one line of days and hours.
+  Chiama, WhatsApp, Prenota online (added when online booking went live, 2026-11-27) and one line of days and hours.
 - Home and menu stop competing: the home page owns "osteria a Siena", the story and the explanations;
   the menu owns dish names with prices. New home meta description (SEO audit section 3). Dish terms that
   must stay in the home text: SEO audit section 2.
@@ -160,4 +160,4 @@ most about 8 KB of CSS and 6 KB of script (frontend audit section 7); gallery im
 Truffle "tutto l'anno" next to the menu's "di stagione"; three wine names to proofread and the heading
 "Rosé e bollicine"; whether the gran tagliere is the Tagliere del Cacciatore; pici al ragù di cinghiale
 named on the home page while the menu lists tagliatelle al ragù di cinghiale; whether WhatsApp is answered
-on the landline; larger originals of the lantern, the wall photographs and the amaro photo for the gallery.
+on the landline (answered 2026-12-04: it has its own mobile number, see `qa/ledger.md`); larger originals of the lantern, the wall photographs and the amaro photo for the gallery.

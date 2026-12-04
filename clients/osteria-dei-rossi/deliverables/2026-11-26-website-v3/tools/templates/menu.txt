@@ -73,6 +73,7 @@
       <div class="prenota__actions" data-reveal>
         <a class="btn btn--light" href="tel:+390577287592">{{c:menu-page.closing_btn_call}} {{arrow}}</a>
         <a class="btn btn--line" href="{{u:wa}}" target="_blank" rel="noopener">{{c:menu-page.closing_btn_whatsapp}} {{arrow}}</a>
+        <a class="btn btn--line" href="{{u:online}}">{{c:prenota.btn_online}} {{arrow}}</a>
       </div>
       <p data-reveal><a class="link" href="{{u:dove}}">{{c:prenota.link_dove}} {{arrow}}</a></p>
       <p data-reveal><a class="link" href="{{u:home}}">{{c:menu-page.back_home_link}} {{arrow}}</a></p>

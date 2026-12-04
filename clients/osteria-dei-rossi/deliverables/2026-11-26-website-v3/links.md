@@ -2,7 +2,7 @@
 
 Internal hand-over note, English. Every address below is fixed: it will not change with later versions,
 so it is safe on printed QR codes, in the Google Business Profile and in social posts.
-`www.osteriadeirossi.it` is the domain the founder chose; the site is not online yet.
+`www.osteriadeirossi.it` is the domain the founder chose.
 
 ## Where each place sends people
 
@@ -10,9 +10,9 @@ so it is safe on printed QR codes, in the Google Business Profile and in social 
 |---|---|---|---|
 | Google Business Profile, "Website" | `https://www.osteriadeirossi.it/` | `https://www.osteriadeirossi.it/en/` | The gate opening, then the first screen with address, phone and "Prenota un tavolo" |
 | Google Business Profile, "Menu" | `https://www.osteriadeirossi.it/menu/` | `https://www.osteriadeirossi.it/en/menu/` | The menu with prices (the only page with prices) |
-| Google Business Profile, "Reservations" | `https://www.osteriadeirossi.it/#prenota` | `https://www.osteriadeirossi.it/en/#prenota` | Call and WhatsApp buttons with the opening hours |
+| Google Business Profile, "Reservations" | `https://www.osteriadeirossi.it/#prenota` | `https://www.osteriadeirossi.it/en/#prenota` | Call, WhatsApp and online booking buttons with the opening hours |
 | Instagram and Facebook profile link | `https://www.osteriadeirossi.it/#porta` | `https://www.osteriadeirossi.it/en/#porta` | The first screen at once, without the opening animation |
-| Hotels, guides, Maps | `https://www.osteriadeirossi.it/dove-siamo/` | `https://www.osteriadeirossi.it/en/find-us/` | Address, directions, call, WhatsApp, hours |
+| Hotels, guides, Maps | `https://www.osteriadeirossi.it/dove-siamo/` | `https://www.osteriadeirossi.it/en/find-us/` | Address, directions, call, WhatsApp, online booking, hours |
 | Wine list | `https://www.osteriadeirossi.it/vini/` | `https://www.osteriadeirossi.it/en/wine-list/` | The wine list, without prices |
 
 A link that ends with `#something` opens the page at that place and skips the opening animation.

@@ -17,6 +17,7 @@
       <a class="btn" href="https://maps.google.com/?cid=5066073290586870112" target="_blank" rel="noopener">{{c:dove-page.btn_maps}} {{arrow}}</a>
       <a class="btn btn--line" href="tel:+390577287592">{{c:dove-page.btn_call}} {{arrow}}</a>
       <a class="btn btn--line" href="{{u:wa}}" target="_blank" rel="noopener">{{c:prenota.btn_whatsapp}} {{arrow}}</a>
+      <a class="btn btn--line" href="{{u:online}}">{{c:prenota.btn_online}} {{arrow}}</a>
     </div>
     <p class="dove-hero__hours"><strong>{{c:dove-page.hero_hours}}</strong><span>{{c:dove-page.hero_hours_note}}</span></p>
   </div>
@@ -94,6 +95,7 @@
       <div class="prenota__actions" data-reveal>
         <a class="btn btn--light" href="tel:+390577287592">{{c:prenota.btn_call}} {{arrow}}</a>
         <a class="btn btn--line" href="{{u:wa}}" target="_blank" rel="noopener">{{c:prenota.btn_whatsapp}} {{arrow}}</a>
+        <a class="btn btn--line" href="{{u:online}}">{{c:prenota.btn_online}} {{arrow}}</a>
       </div>
     </div>
     <div class="prenota__hours" data-reveal-group>

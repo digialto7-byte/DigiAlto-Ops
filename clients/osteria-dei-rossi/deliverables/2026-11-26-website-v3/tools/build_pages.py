@@ -326,7 +326,8 @@ class Page:
             'lang_it': self.u(URLS[(kind, 'it')]),
             'lang_en': self.u(URLS[(kind, 'en')]),
             'twin': self.u(URLS[(kind, twin_lang)]),
-            'wa': 'https://wa.me/390577287592?text=' + quote(self.c('global-nav', 'whatsapp_text'), safe=''),
+            'wa': 'https://wa.me/393887587145?text=' + quote(self.c('global-nav', 'whatsapp_text'), safe=''),
+            'online': 'https://app.digialto.com/prenota/osteria-dei-rossi',
         }
 
     def srcset(self, slug):
