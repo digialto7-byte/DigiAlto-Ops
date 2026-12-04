@@ -1,6 +1,6 @@
 ---
 slug: osteria-dei-rossi
-updated: 2026-12-02
+updated: 2026-12-04
 ---
 
 # Costì / Osteria Dei Rossi: lead hand-off
@@ -31,18 +31,29 @@ The account hits its 5-hour and weekly usage limits. Every turn re-reads the who
   `send_later` safety net per PR. Read migrations yourself; don't spawn reviewers for the lead's reads.
 - The lead itself is replaced the same way: update this file, start a fresh lead, tell the founder.
 
-## Sessions (2026-12-02 evening, lead V6 → V7)
+## Sessions (2026-12-04 midday, lead V7 → V8)
 | Session | Id | State |
 |---|---|---|
-| Lead | V7: the newest "Costì Lead" chat. V6 `session_018fKcCmzL791rGoPQ4z5rrw` retired at 387k | Talks to the founder; merges; reads every migration |
-| Opus builder (push + earlier work) | `session_018fKcCmgMsNz99zzmih4EmC` | Building **web push PR B** (sw.js push/notificationclick, «Notifiche» card + iOS Home-Screen hint, subscribe/unsubscribe/test routes, «Costi fissi» link in Altro › Impostazioni). Merged by it: #238, #239, #240, #241. Retire after PR B; ~130k+ context |
-| Opus builder, effort medium | `session_018fKcCiz9c4s6obsi9ji55o` | **#243 fatture → costi fissi** (draft). Told to rename its migration to `20261209100100_invoice_fixed_cost.sql`, merge main (no rebase), fix pins, then report. Plan in `docs/plans/2026-12-02-invoice-fixed-costs.md` |
-| Sonnet builder | `session_018fKcCkW8vjjWZZZaNzy6BF` | DONE (#237, #242). Idle; archive once the founder has seen the board |
-| Retired | V5 `session_018fKcCn6noYxkMrGVg3PPUM`, earlier builders | Work merged |
+| Lead | V8: the newest "Costì Lead" chat. V7 `session_018fKcCj1krT81tLVaejWcra` retired at ~615k | Talks to the founder; merges; reads every migration |
+| Builders | none running | All of V7's builders reported done (#243–#252). Idle sessions the founder may archive: `…mgMsNz99zzmih4EmC` (~690k), `…iz9c4s6obsi9ji55o`, `…mwUTCVfKaBjFcMnKC`, `…k5xdkZ9mHuPqG76Zh`, `…m8mps4qisUQzcGL3U`, `…m6jngpFvtBGaco4sk`, `…n2Y4ABQsyuxG4LVMo`, `…kW8vjjWZZZaNzy6BF`. The lead's archive_session is refused by its permission check |
 
-**Open app PRs:** #243 (above); **#244** (lead's own: `.env.example` VAPID vars blank + runbook rows; config tests 167 pass locally; subscribed; merge when CI green, head a33d3c7b).
-**Merge order:** #244 any time; #243 after its rename (must sort after main's newest); web push PR B whenever green.
-**Founder 2026-12-02: weekly usage reset; parallel builders OK with sensible model/effort; MVP: keep NEW tests lean, never weaken existing ones.**
+**Open app PRs:** none (only #114, parked). **Live DB newest migration: 20261209101900** (after the #250 deploy).
+
+## Merged by V7 (2026-12-02 → 12-04), CI green on each head, lead read every migration
+- #244 `.env.example` VAPID (lead fixed the env test: exact-line pins for the two blank keys). #245 web push PR B. **Web push verified live 2026-12-03** (founder's VAPID keys in Vercel; test push arrived on iPhone).
+- #243 invoices → fixed costs (6 categories) — **superseded by #250**. #246 «Ubicazione» asked only when an invoice has a live stock line (20261209100200) + first «Centri di costo» screen. #247 ☰ menu drawer, Home Notifiche box, Personale/Dispositivi into the drawer, «Notifiche sul telefono».
+- **SP5 entitlements complete:** #248 plan (docs/plans/2026-12-03-sp5-entitlements.md; lead notes L1–L3 in it), #249 core (catalogue, plans legacy-full + tier-1..3 placeholders, append-only subscription/override/mode events, no mode row = observe, observation counters, feature_check RPC JWT-only, connector switch absorbed), #251 gates (75 procedures +1 line each, gate trigger on cost_centre/location/invoice skipping service-role and nested checks, public booking gated inside SQL after the HMAC gate, cron skips in enforce only), #252 console «Funzionalità» (platform_staff only, require_console first, event + platform audit) + connector booking gated on reservations + extraction_due skip. Every tenant: legacy-full, observe; tenant #1's observation log should stay empty. SP13 flips to enforce (founder's call).
+- #250 **Costi fissi = Centri di costo** (founder 2026-12-03): every approved non-stock line counts as a fixed cost of its centre in the invoice month (`cost_centre.counts_as_fixed`, default true); manual link retired (functions dropped, table + enum kept as history); centres managed inside Costi fissi. **Home redesign** (one card style, inline-SVG icons, Notifiche for owner AND admin — alert_select/acknowledge_alert widened to admin, «Da fare» rows, empty Andamento tiles = title + «Dettagli ▾», → go buttons, password link in the drawer).
+- Live data by the lead 2026-12-03: cost centres Spese generali, Affitto, Utenze, Manutenzione, Consulenze at tenant #1 (created_by = founder's admin row).
+- Founder's invoice CHERICI RICCARDO (2026-11-02, €800 net, non-stock, Consulenze) was still in review on 12-04: once approved it shows under Consulenze for November with no further step.
+
+## CI hazards seen by V7
+- "Install Playwright system dependencies" 10-min timeout (infra) and **port 54326 held by the runner's own Runner.Worker** (stack never starts). Lead and builders get 403 on rerun-failed-jobs: ask the founder to click «Re-run failed jobs». **Proposed to the founder, awaiting "fix ports":** move the local stack ports (54320–54329) below 32768 (small Sonnet PR).
+- Two PRs adding migrations in parallel collide on numbers; the second to merge renames. A squash-merged base leaves its stacked PR "dirty": merge main (no rebase).
+- Builders' own permission checks often refuse mark-ready and sometimes send_message: the lead marks ready via `POST .../pulls/{n}/ccr/ready_for_review` and reads builder transcripts with list_events if a report is missing. Builders don't get PR events: the lead forwards CI failures with the exact failing tests.
+
+## Next (founder's queue)
+SP6 tenant status (suspended → 423 on writes) → SP7 invitation + onboarding. Small: ports fix (awaiting founder), «Centri di costo» done. Founder still to: approve «da approvare» strings (#237–#252), MCP checks (booking retest, «Revoca», 1-hour refresh, then delete «Costi spike»), AT14 catalogue writes on staging, DPA addendum later.
 
 ## Merged by V6 (2026-11-29 → 12-02), all CI green, lead read every migration
 - #236 fix: MCP confirmation token cut by the 300-char sanitiser → `toolData(…, verbatim)` for schema-pinned tokens. Lesson: long opaque tokens must bypass the cap only after an inert-alphabet schema.
