@@ -37,7 +37,7 @@ The account hits its 5-hour and weekly usage limits. Every turn re-reads the who
 | Lead | V8: the newest "Costì Lead" chat. V7 `session_018fKcCj1krT81tLVaejWcra` retired at ~615k | Talks to the founder; merges; reads every migration |
 | Builders | none running | All of V7's builders reported done (#243–#252). Idle sessions the founder may archive: `…mgMsNz99zzmih4EmC` (~690k), `…iz9c4s6obsi9ji55o`, `…mwUTCVfKaBjFcMnKC`, `…k5xdkZ9mHuPqG76Zh`, `…m8mps4qisUQzcGL3U`, `…m6jngpFvtBGaco4sk`, `…n2Y4ABQsyuxG4LVMo`, `…kW8vjjWZZZaNzy6BF`. The lead's archive_session is refused by its permission check |
 
-**Open app PRs:** none (only #114, parked). **Live DB newest migration: 20261209101900** (after the #250 deploy).
+**Open app PRs:** none (only #114, parked). **Live DB newest migration: 20261209102000** (after the #254 deploy, 2026-12-05).
 
 ## Merged by V7 (2026-12-02 → 12-04), CI green on each head, lead read every migration
 - #244 `.env.example` VAPID (lead fixed the env test: exact-line pins for the two blank keys). #245 web push PR B. **Web push verified live 2026-12-03** (founder's VAPID keys in Vercel; test push arrived on iPhone).
@@ -53,6 +53,7 @@ The account hits its 5-hour and weekly usage limits. Every turn re-reads the who
 - Builders' own permission checks often refuse mark-ready and sometimes send_message: the lead marks ready via `POST .../pulls/{n}/ccr/ready_for_review` and reads builder transcripts with list_events if a report is missing. Builders don't get PR events: the lead forwards CI failures with the exact failing tests.
 
 ## Next (founder's queue)
+- **V8 2026-12-05 merged:** #253 month picker in Costi fissi (‹ mese precedente / successivo ›), #254 fixed cost = invoice net_total allocated pro rata to live lines (residual vs invoiced line_amount, not net of credit), migration 20261209102000; CHERICI Nov → €800. Both builders done (founder may archive `…ChfzgDYViyZNC1PpAB`, `…CkwqkSnRHb1jovD6sV`). **Permission check refuses the lead's mark-ready and merge (2026-12-05): the founder clicks both.**
 - **V8 2026-12-05:** builder `session_018fKcChfzgDYViyZNC1PpAB` (Sonnet) = PR fix/fixed-cost-month-picker (the Costi fissi card showed only months[0]; Nov invoice CHERICI invisible in December). **Founder 2026-12-05: CHERICI counts €800 in fixed costs**, not the €769.23 line (the €30.77 is the 4% contribution, read as «IVA»; lines are frozen after approval by `invoice_line_frozen`). Next builder (Opus, after the picker merges): fixed cost includes invoice-level charges = net_total − Σ live lines, pro rata to the lines, non-stock share only; VAT stays out. Then ports fix, then SP6.
 SP6 tenant status (suspended → 423 on writes) → SP7 invitation + onboarding. Small: ports fix (awaiting founder), «Centri di costo» done. Founder still to: approve «da approvare» strings (#237–#252), MCP checks (booking retest, «Revoca», 1-hour refresh, then delete «Costi spike»), AT14 catalogue writes on staging, DPA addendum later.
 
