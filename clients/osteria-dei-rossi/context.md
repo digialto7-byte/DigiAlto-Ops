@@ -703,6 +703,8 @@ Facts live in [[knowledge/clients/osteria-dei-rossi/profile]]. This file tracks 
 - 2026-10-21 — Project repo: private `digialto7-byte/osteria-dei-rossi-app` approved. Claude could not create it (GitHub integration returned 403); the founder creates the empty repo and gives the Claude GitHub App access (by: founder)
 
 ## Open items
+
+- 2026-12-05: Google Search Console Domain property `osteriadeirossi.it` verified by the founder (TXT at Aruba DNS, host @). Next: submit sitemap https://www.osteriadeirossi.it/sitemap.xml, URL inspection + request indexing for /, /en/, /menu/, /en/menu/, add DigiAlto as user; then Bing import. Google Business «Prenota» link = https://app.digialto.com/prenota/osteria-dei-rossi (founder adding it).
 - [ ] Founder confirms the remaining profile.md facts and removes `[unverified]` markers (trading name, colours and fonts approved 2026-10-22)
 - [ ] Founder approves `deliverables/2026-10-21-kickoff/project-plan.md` (47 milestones: MVP M0–M25, Phase 2 M26–M40, Phase 3 M41–M46) and ADR-001 to ADR-005 (all `proposed`)
 - [ ] Founder answers the plan's open questions Q1–Q29 (Q9 answered; Q10 answered for Vercel, Supabase Pro for production backups still open before M25; Q11 open, not blocking M0)
